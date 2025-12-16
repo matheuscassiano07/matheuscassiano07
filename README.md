@@ -1,41 +1,54 @@
-<div align="left">
-  <pre>
-root@cassiano:~# python3 whoami.py
-> MATHEUS CASSIANO
-> GEN_AI_ARCHITECT | CLOUD_SPECIALIST | PYTHON_DEV
-  </pre>
-</div>
+<h1 align="center">Matheus Cassiano</h1>
 
-### ⚡ SYSTEM STATUS: `ONLINE`
+<p align="center">
+  <strong>Software Developer | GenAI & Cloud Enthusiast</strong><br>
+  Focused on building scalable solutions using Python, AWS, and Artificial Intelligence.
+</p>
 
-> **"Code is leverage. I build autonomous agents that do the work for you."**
+<p align="center">
+  <a href="https://linkedin.com/in/matheus-cassiano-">
+    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:matheus7cassiano@gmail.com">
+    <img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://portfolio-matheus-cassiano.vercel.app">
+    <img src="https://img.shields.io/badge/-Portfolio-000000?style=flat&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
-Não escrevo código para encher linguiça. Crio **arquiteturas em nuvem (AWS)** e **agentes de IA (RAG)** que leem, analisam e executam tarefas complexas para eliminar o trabalho manual.
+<br>
 
----
+## 🚀 About Me
 
-### 🏗️ ARCHITECTURE & ARSENAL
+I am a Software Developer with a strong background in **Python** and **Process Automation**. Currently, I am specializing in **Generative AI (LLMs)** and **Cloud Computing (AWS)** to create intelligent systems that solve real-world business problems.
 
-| **BRAIN (AI & DATA)** | **SPINE (INFRA & CLOUD)** | **HANDS (AUTOMATION & CODE)** |
-| :--- | :--- | :--- |
-| ![OpenAI](https://img.shields.io/badge/OpenAI-GPT4-black?style=flat-square&logo=openai) | ![AWS](https://img.shields.io/badge/AWS-Serverless-232F3E?style=flat-square&logo=amazon-aws) | ![Python](https://img.shields.io/badge/Python-Scripting-3776AB?style=flat-square&logo=python&logoColor=white) |
-| ![LangChain](https://img.shields.io/badge/LangChain-RAG-1C3C3C?style=flat-square&logo=chainlink) | ![Docker](https://img.shields.io/badge/Docker-Container-2496ED?style=flat-square&logo=docker) | ![N8N](https://img.shields.io/badge/N8N-Workflow-EA4B71?style=flat-square&logo=n8n) |
-| ![Pandas](https://img.shields.io/badge/Pandas-Analytics-150458?style=flat-square&logo=pandas) | ![SQL](https://img.shields.io/badge/Data-Storage-4479A1?style=flat-square&logo=postgresql) | ![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git) |
+* 🔭 **Current Focus:** Developing RAG (Retrieval-Augmented Generation) applications using LangChain and OpenAI.
+* 🌱 **Learning:** Cloud Infrastructure Architecture and Serverless Deployment.
+* 💼 **Goal:** To leverage technology to drive efficiency and innovation in high-performance teams.
 
----
+<br>
 
-### 📡 CURRENT OPERATIONS
+## 🛠️ Technical Stack
 
-```python
-class CurrentFocus:
-    def __init__(self):
-        self.project = "RAG Chatbot for Technical Docs"
-        self.status = "Optimizing Vector Search"
-        self.goal = "Eliminate manual reading of manuals"
+**Artificial Intelligence & Data**
+<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 
-    def contact_me(self):
-        return {
-            "LinkedIn": "/in/matheus-cassiano-",
-            "Portfolio": "portfolio-matheus-cassiano.vercel.app",
-            "Email": "matheus7cassiano@gmail.com"
-        }
+**Cloud & Infrastructure**
+<br>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
+
+**Automation**
+<br>
+<img src="https://img.shields.io/badge/N8N-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+
+<br>
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=matheuscassiano07&show_icons=true&theme=default&hide_border=true&count_private=true)
