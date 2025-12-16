@@ -1,57 +1,41 @@
-<h1 align="center">Matheus Cassiano</h1>
-<h3 align="center">🚀 Python Developer | GenAI & RAG | Cloud & Automation</h3>
-
-<p align="center">
-  <b>Building scalable AI agents and automating business workflows.</b>
-</p>
-
----
-
-### 👨‍💻 Profile
-
-Focused on **Generative AI (LLMs)** and **Cloud Architecture (AWS)**.
-My goal is to solve real business problems by eliminating manual tasks with Python and building intelligent assistants using LangChain and OpenAI.
-
-- 🔭 **Current Project:** RAG Chatbot for reading technical documentation.
-- 🌱 **Learning:** Serverless Architecture & Vector Databases optimization.
-- ⚡ **Mindset:** "Driven by efficiency and results."
-
----
-
-### 🛠️ Tech Stack
-
 <div align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-
-  <img src="https://img.shields.io/badge/N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <pre>
+root@cassiano:~# python3 whoami.py
+> MATHEUS CASSIANO
+> GEN_AI_ARCHITECT | CLOUD_SPECIALIST | PYTHON_DEV
+  </pre>
 </div>
 
-<br>
+### ⚡ SYSTEM STATUS: `ONLINE`
+
+> **"Code is leverage. I build autonomous agents that do the work for you."**
+
+Não escrevo código para encher linguiça. Crio **arquiteturas em nuvem (AWS)** e **agentes de IA (RAG)** que leem, analisam e executam tarefas complexas para eliminar o trabalho manual.
 
 ---
 
-### 📬 Connect
+### 🏗️ ARCHITECTURE & ARSENAL
 
-<div align="left">
-  <a href="https://linkedin.com/in/matheus-cassiano-" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://portfolio-matheus-cassiano.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Badge"/>
-  </a>
-  <a href="mailto:matheus7cassiano@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
-  </a>
-</div>
+| **BRAIN (AI & DATA)** | **SPINE (INFRA & CLOUD)** | **HANDS (AUTOMATION & CODE)** |
+| :--- | :--- | :--- |
+| ![OpenAI](https://img.shields.io/badge/OpenAI-GPT4-black?style=flat-square&logo=openai) | ![AWS](https://img.shields.io/badge/AWS-Serverless-232F3E?style=flat-square&logo=amazon-aws) | ![Python](https://img.shields.io/badge/Python-Scripting-3776AB?style=flat-square&logo=python&logoColor=white) |
+| ![LangChain](https://img.shields.io/badge/LangChain-RAG-1C3C3C?style=flat-square&logo=chainlink) | ![Docker](https://img.shields.io/badge/Docker-Container-2496ED?style=flat-square&logo=docker) | ![N8N](https://img.shields.io/badge/N8N-Workflow-EA4B71?style=flat-square&logo=n8n) |
+| ![Pandas](https://img.shields.io/badge/Pandas-Analytics-150458?style=flat-square&logo=pandas) | ![SQL](https://img.shields.io/badge/Data-Storage-4479A1?style=flat-square&logo=postgresql) | ![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git) |
 
-<br>
+---
 
-![Matheus' GitHub stats](https://github-readme-stats.vercel.app/api?username=matheuscassiano07&show_icons=true&theme=dark&hide_border=true&count_private=true)
+### 📡 CURRENT OPERATIONS
+
+```python
+class CurrentFocus:
+    def __init__(self):
+        self.project = "RAG Chatbot for Technical Docs"
+        self.status = "Optimizing Vector Search"
+        self.goal = "Eliminate manual reading of manuals"
+
+    def contact_me(self):
+        return {
+            "LinkedIn": "/in/matheus-cassiano-",
+            "Portfolio": "portfolio-matheus-cassiano.vercel.app",
+            "Email": "matheus7cassiano@gmail.com"
+        }
