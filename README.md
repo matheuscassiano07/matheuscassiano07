@@ -2,23 +2,23 @@
 <h3 align="center">🚀 Python Developer | GenAI & RAG | Cloud & Automation</h3>
 
 <p align="center">
-  <b>Transformo processos manuais em eficiência digital e construo IAs que geram valor real.</b>
+  <b>Building scalable AI agents and automating business workflows.</b>
 </p>
 
 ---
 
-### 👨‍💻 Quem sou eu (Em 10 segundos)
+### 👨‍💻 Profile
 
-Foco total em **Inteligência Artificial Generativa (LLMs)** e **Arquitetura Cloud (AWS)**.
-Minha missão é simples: usar tecnologia para resolver problemas de negócio, seja automatizando um setor de vendas (como fiz na prática) ou criando assistentes virtuais inteligentes.
+Focused on **Generative AI (LLMs)** and **Cloud Architecture (AWS)**.
+My goal is to solve real business problems by eliminating manual tasks with Python and building intelligent assistants using LangChain and OpenAI.
 
-- 🔭 **Trabalhando em:** Chatbot RAG com LangChain & OpenAI para análise de documentos técnicos.
-- 🌱 **Aprendendo:** Arquitetura Serverless AWS e Otimização de Vector Databases.
-- ⚡ **Mindset:** "Não escrevo código, crio soluções."
+- 🔭 **Current Project:** RAG Chatbot for reading technical documentation.
+- 🌱 **Learning:** Serverless Architecture & Vector Databases optimization.
+- ⚡ **Mindset:** "Driven by efficiency and results."
 
 ---
 
-### 🛠️ Arsenal Técnico (Stack)
+### 🛠️ Tech Stack
 
 <div align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -38,14 +38,14 @@ Minha missão é simples: usar tecnologia para resolver problemas de negócio, s
 
 ---
 
-### 📬 Conecte-se comigo
+### 📬 Connect
 
 <div align="left">
   <a href="https://linkedin.com/in/matheus-cassiano-" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
   <a href="https://portfolio-matheus-cassiano.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Badge"/>
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Badge"/>
   </a>
   <a href="mailto:matheus7cassiano@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
