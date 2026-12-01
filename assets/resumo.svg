@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" role="img" aria-label="Resumo de atividade no GitHub">
+  
+  <style>
+    .bg{fill:#ffffff;stroke:#d8e1ec}
+    .t{font:600 15px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0f172a}
+    .n{font:700 26px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0f172a}
+    .l{font:400 12px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#57606a}
+    .s{font:400 11px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8b949e}
+    .trilho{fill:#eef2f7}
+    .fade{opacity:0;animation:in .6s ease forwards}
+    @keyframes in{to{opacity:1}}
+    @media (prefers-color-scheme: dark){
+      .bg{fill:#0d1117;stroke:#30363d}
+      .t,.n{fill:#e6edf3}
+      .l{fill:#9da7b3}
+      .trilho{fill:#21262d}
+    }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect class="bg" x=".5" y=".5" width="839" height="149" rx="14"/>
+  <rect x="24" y="22" width="4" height="16" rx="2" fill="url(#g)"/>
+  <text class="t" x="36" y="35">Atividade no GitHub</text>
+  <text class="s" x="816" y="35" text-anchor="end">4 anos de GitHub · atualizado em 01/12/2026</text>
+  <line x1="182.4" y1="56" x2="182.4" y2="108" stroke="#8b949e" stroke-opacity=".25"/><line x1="340.8" y1="56" x2="340.8" y2="108" stroke="#8b949e" stroke-opacity=".25"/><line x1="499.20000000000005" y1="56" x2="499.20000000000005" y2="108" stroke="#8b949e" stroke-opacity=".25"/><line x1="657.6" y1="56" x2="657.6" y2="108" stroke="#8b949e" stroke-opacity=".25"/><g class="fade" style="animation-delay:0ms">
+        <text class="n" x="103.2" y="80" text-anchor="middle">3.091</text>
+        <text class="l" x="103.2" y="102" text-anchor="middle">contribuições no total</text></g><g class="fade" style="animation-delay:90ms">
+        <text class="n" x="261.6" y="80" text-anchor="middle">2.934</text>
+        <text class="l" x="261.6" y="102" text-anchor="middle">no último ano</text></g><g class="fade" style="animation-delay:180ms">
+        <text class="n" x="420" y="80" text-anchor="middle">2.096</text>
+        <text class="l" x="420" y="102" text-anchor="middle">commits</text></g><g class="fade" style="animation-delay:270ms">
+        <text class="n" x="578.4000000000001" y="80" text-anchor="middle">2 dias</text>
+        <text class="l" x="578.4000000000001" y="102" text-anchor="middle">sequência atual (maior: 20)</text></g><g class="fade" style="animation-delay:360ms">
+        <text class="n" x="736.8000000000001" y="80" text-anchor="middle">20</text>
+        <text class="l" x="736.8000000000001" y="102" text-anchor="middle">repositórios públicos</text></g>
+  <rect x="24" y="128" width="792" height="3" rx="1.5" fill="url(#g)" opacity=".8"/>
+</svg>
