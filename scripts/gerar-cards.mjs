@@ -69,22 +69,74 @@ const frescos = nodes
     langs: r.languages.edges.map((e) => ({ nome: e.node.name, cor: e.node.color || "#8b949e", size: e.size })),
   }));
 
+// Repositórios de outras pessoas ou organizações onde você colabora: contam só
+// os seus commits e os seus pull requests, não o trabalho dos outros.
+async function lerColaboracoes() {
+  const d = await gql(
+    `query($login:String!){ user(login:$login){ id repositories(ownerAffiliations:[COLLABORATOR, ORGANIZATION_MEMBER], first:50){ nodes{
+      nameWithOwner name owner{ login } isPrivate isFork pushedAt
+      primaryLanguage{ name color }
+      languages(first:10, orderBy:{field:SIZE, direction:DESC}){ edges{ size node{ name color } } }
+      defaultBranchRef{ target{ ... on Commit{ todos:history{ totalCount } } } }
+    } } } }`,
+    { login: USUARIO },
+    TOKEN,
+  );
+  const lista = d.user.repositories.nodes.filter((r) => !r.isFork && r.defaultBranchRef);
+  if (!lista.length) return [];
+  const partes = lista.map(
+    (r, i) => `r${i}: repository(owner:${JSON.stringify(r.owner.login)}, name:${JSON.stringify(r.name)}){ defaultBranchRef{ target{ ... on Commit{ history(author:{id:${JSON.stringify(d.user.id)}}){ totalCount } } } } }
+    p${i}: search(type:ISSUE, query:${JSON.stringify(`repo:${r.nameWithOwner} is:pr author:${USUARIO}`)}){ issueCount }`,
+  );
+  const m = await gql(`query{ ${partes.join(" ")} }`, {}, TOKEN);
+  return lista
+    .map((r, i) => {
+      const meus = m[`r${i}`]?.defaultBranchRef?.target?.history?.totalCount ?? 0;
+      const todos = r.defaultBranchRef.target.todos.totalCount || 1;
+      return {
+        nome: r.nameWithOwner,
+        colab: true,
+        dono: r.owner.login,
+        privado: r.isPrivate,
+        pushedAt: r.pushedAt,
+        linguagem: r.primaryLanguage?.name || null,
+        cor: r.primaryLanguage?.color || "#8b949e",
+        commits: meus,
+        prs: m[`p${i}`]?.issueCount ?? 0,
+        // linguagens pesadas pela sua parte dos commits
+        langs: r.languages.edges.map((e) => ({ nome: e.node.name, cor: e.node.color || "#8b949e", size: Math.round((e.size * meus) / todos) })),
+      };
+    })
+    .filter((r) => r.commits > 0 || r.prs > 0);
+}
+
+let colaboracoes = [], colabOk = true;
+try {
+  colaboracoes = await lerColaboracoes();
+} catch (e) {
+  colabOk = false;
+  console.warn("Não deu para ler as colaborações:", e.message);
+}
+
 // Junta com o que já se sabia: repositórios que este token não enxerga (privados)
 // continuam com os últimos números conhecidos.
 let anteriores = {};
 try {
   anteriores = JSON.parse(await readFile(join(SAIDA, "dados.json"), "utf8")).repos || {};
 } catch {}
-const viuPrivados = frescos.some((r) => r.privado);
-const repos = Object.fromEntries(frescos.map((r) => [r.nome, r]));
-if (!viuPrivados)
-  for (const [nome, r] of Object.entries(anteriores)) if (!repos[nome]) repos[nome] = { ...r, privado: true };
+const viuPrivados = [...frescos, ...colaboracoes].some((r) => r.privado);
+const repos = Object.fromEntries([...frescos, ...colaboracoes].map((r) => [r.nome, r]));
+for (const [nome, r] of Object.entries(anteriores)) {
+  if (repos[nome]) continue;
+  if (r.colab ? !colabOk || (r.privado && !viuPrivados) : !viuPrivados) repos[nome] = r.colab ? r : { ...r, privado: true };
+}
 const lista = Object.values(repos);
 
 const totalCommits = lista.reduce((s, r) => s + r.commits, 0);
 const totalPRs = lista.reduce((s, r) => s + r.prs, 0);
 const totalRepos = lista.length;
 const privados = lista.filter((r) => r.privado).length;
+const colabs = lista.filter((r) => r.colab).length;
 
 // ---------- contribuições (calendário do perfil) ----------
 const base = await gql(
@@ -231,7 +283,10 @@ function cardResumo() {
   const itens = [
     [totalCommits, fmt, ["commits", "em todos os repositórios"]],
     [totalPRs, fmt, ["pull requests", "em todos os repositórios"]],
-    [totalRepos, fmt, ["repositórios", privados ? `${privados} privados` : "públicos"]],
+    [totalRepos, fmt, ["repositórios", [
+      privados && `${privados} ${privados === 1 ? "privado" : "privados"}`,
+      colabs && `${colabs} em colaboração`,
+    ].filter(Boolean).join(" · ") || "públicos"]],
     [totalContrib, fmt, ["contribuições", "no perfil"]],
     [maior, (v) => `${v} dias`, ["maior sequência", "com contribuição"]],
   ];
@@ -310,16 +365,17 @@ function cardProjetos() {
   const tiles = projetos
     .map((r, i) => {
       const x = 24 + (i % COLS) * (larg + GAP), y = TOPO + Math.floor(i / COLS) * (ALT + GAP);
-      const nome = NOMES[r.nome] || r.nome;
+      const nome = NOMES[r.nome] || (r.colab ? r.nome.split("/")[1] : r.nome);
+      const tipo = r.colab ? `com ${r.dono}${r.privado ? ", privado" : ""}` : r.privado ? "código privado" : "público";
       const nx = x + 30 + (r.privado ? 14 : 0);
       return `<g class="sobe" style="animation-delay:${120 + i * 55}ms">
       <rect class="tile" x="${x}" y="${y}" width="${larg}" height="${ALT}" rx="10"/>
       <circle cx="${x + 16}" cy="${y + 19}" r="5" fill="${r.cor}"/>
       ${r.privado ? cadeado(x + 28, y + 9) : ""}
       <text class="nm" x="${nx}" y="${y + 23}">${esc(corta(nome, r.privado ? 34 : 36))}</text>
-      <text class="s" x="${x + 30}" y="${y + 40}">${esc(r.linguagem || "sem linguagem")} · ${r.privado ? "código privado" : "público"} · ${esc(relativo(r.pushedAt))}</text>
+      <text class="s" x="${x + 30}" y="${y + 40}">${esc(r.linguagem || "sem linguagem")} · ${esc(tipo)} · ${esc(relativo(r.pushedAt))}</text>
       <text class="nm" x="${x + larg - 14}" y="${y + 23}" text-anchor="end">${fmt(r.commits)}</text>
-      <text class="s" x="${x + larg - 14}" y="${y + 40}" text-anchor="end">${r.commits === 1 ? "commit" : "commits"}${r.prs ? ` · ${fmt(r.prs)} PRs` : ""}</text>
+      <text class="s" x="${x + larg - 14}" y="${y + 40}" text-anchor="end">${r.commits === 1 ? "commit" : "commits"}${r.colab ? (r.commits === 1 ? " seu" : " seus") : ""}${r.prs ? ` · ${fmt(r.prs)} PRs` : ""}</text>
     </g>`;
     })
     .join("");
@@ -354,6 +410,6 @@ const selo = seloNurbie();
 if (selo) await writeFile(join(SAIDA, "nurbie.svg"), selo);
 await writeFile(join(SAIDA, "dados.json"), JSON.stringify({ atualizadoEm: agora.toISOString(), repos }, null, 1));
 console.log({
-  totalCommits, totalPRs, totalRepos, privados, viuPrivados, totalContrib, diasAtivos, maior,
+  totalCommits, totalPRs, totalRepos, privados, colabs, colabOk, viuPrivados, totalContrib, diasAtivos, maior,
   topL: topL.map((l) => `${l.nome} ${l.pct.toFixed(1)}%`),
 });
