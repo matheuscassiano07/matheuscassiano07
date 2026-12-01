@@ -10,6 +10,8 @@
 
 ## Sobre mim
 
+<img src="assets/aceno.gif" align="right" width="170" alt="Avatar do Matheus acenando" />
+
 Sou desenvolvedor com base forte em **Python** e **automação de processos**. Hoje trabalho com **IA generativa (LLMs e RAG)** e **nuvem (AWS)** para criar sistemas que resolvem problemas reais de negócio: de sites que vendem pelo WhatsApp a um CRM com assistente de IA.
 
 - 🔭 **Construindo agora:** o [Nurbie](https://nurbie.com.br), CRM para obras e atendimento com IA
