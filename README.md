@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/matheus-cassiano-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:matheus7cassiano@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-  <a href="https://portfolio-matheus-cassiano.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://linkedin.com/in/matheus-cassiano-"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" alt="LinkedIn" /></a>
+  <a href="mailto:matheus7cassiano@gmail.com"><img src="https://img.shields.io/badge/E--mail-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="E-mail" /></a>
+  <a href="https://portfolio-matheus-cassiano.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000" alt="Portfólio" /></a>
 </p>
 
 ## Sobre mim
@@ -36,37 +36,39 @@ Sou desenvolvedor com base forte em **Python** e **automação de processos**. H
 | Projeto | O que é | Stack |
 | --- | --- | --- |
 | **[Nurbie](https://nurbie.com.br)** <br><sub>código privado</sub> | <a href="https://nurbie.com.br"><img src="https://raw.githubusercontent.com/matheuscassiano07/matheuscassiano07/cards/nurbie.svg" alt="Pull requests e commits da Nurbie" /></a><br>CRM para obras e atendimento com IA, multiempresa, com assistente que entende a operação de cada cliente | Node.js · SQLite · Docker · Claude |
-| **[Caça Fumaça (ODS 13)](https://github.com/matheuscassiano07/ODS13-Weather-Tracker)** <br><sub>[ver no ar](https://hackaton-coral.vercel.app)</sub> | Monitoramento climático em tempo real e alertas de desastres, com doações gamificadas via Mercado Pago | JavaScript · Tailwind · OpenWeather |
-| **[Noir: Fraud Risk Intelligence](https://github.com/matheuscassiano07/noir-fraud-risk-intelligence)** | Sistema de Machine Learning para detectar lavagem de dinheiro em mais de 6 milhões de transações | Python · scikit-learn · Random Forest |
-| **[J.A.R.V.I.S.](https://github.com/matheuscassiano07/jarvis)** | Assistente de voz e visão para automação do desktop | Python · Groq (Llama 3) · n8n |
-| **[Proposta Bevilacqua](https://github.com/matheuscassiano07/apresentacao-final)** <br><sub>[ver no ar](https://bevilacqua.vercel.app)</sub> | Apresentação comercial interativa para um escritório de arquitetura e engenharia | Next.js · React · Tailwind |
-| **[Minuta automática](https://github.com/matheuscassiano07/automacao-minuta-bevilacqua)** | Gera contratos em PDF a partir de um modelo LaTeX | Python · LaTeX · Docker |
-| **[DIZE Jeans](https://github.com/matheuscassiano07/dize-jeans)** <br><sub>[ver no ar](https://dize-jeans.vercel.app)</sub> | Site de loja de jeans com catálogo e pedido pelo WhatsApp, preparado para buscadores e IAs | HTML · CSS · JavaScript |
-| **[Paola Bevilacqua](https://github.com/matheuscassiano07/paola-bevilacqua)** <br><sub>[ver no ar](https://paola-bevilacqua.vercel.app)</sub> | Site de psicóloga com agendamento pelo WhatsApp | HTML · CSS · JavaScript |
-| **[Linnea](https://github.com/matheuscassiano07/linnea-site)** <br><sub>[ver no ar](https://matheuscassiano07.github.io/linnea-site/)</sub> | Site da Linnea, software de gestão que se adapta a cada operação | HTML · CSS · JavaScript |
-| **[ZIRA AI](https://github.com/matheuscassiano07/m2-scale-landing-page)** <br><sub>[ver no ar](https://m2-scale-landing-page.vercel.app)</sub> | Landing page de uma plataforma para escritórios de arquitetura e engenharia | HTML · CSS · JavaScript |
+| **[NOIR](https://github.com/matheuscassiano07/noir-fraud-risk-intelligence)** | Detecção de fraude no dataset PaySim (6,3 milhões de transações) com Random Forest, score de risco de 0 a 100 e grafo de contas ligadas | Python · scikit-learn · NetworkX |
+| **[Jarvis](https://github.com/matheuscassiano07/jarvis)** | Assistente pessoal por voz para Windows: Llama 3.3 via Groq, busca na web, leitura da tela com OCR e controle do desktop | Python · Groq · Tesseract |
+| **[Cantevo](https://github.com/matheuscassiano07/m2-scale-landing-page)** <br><sub>[ver no ar](https://m2-scale-landing-page.vercel.app)</sub> | Landing com backend serverless: chat com Gemini, leads no Supabase, painel admin com login e WhatsApp via Evolution API | Node.js · Supabase · Gemini |
+| **[Propostas Bevilacqua](https://github.com/matheuscassiano07/apresentacao-final)** <br><sub>[ver no ar](https://bevilacqua.vercel.app)</sub> | Sistema de propostas para um escritório de arquitetura: link para o cliente, exportação em PDF e minutas de contrato | Next.js · React · TypeScript |
+| **[Minutas automáticas](https://github.com/matheuscassiano07/automacao-minuta-bevilacqua)** | Formulário que calcula os valores e gera o contrato em PDF a partir de um modelo LaTeX | Python · Flask · LaTeX · Docker |
+| **[Caça Fumaça (ODS 13)](https://github.com/matheuscassiano07/ODS13-Weather-Tracker)** <br><sub>[ver no ar](https://hackaton-coral.vercel.app)</sub> | Projeto de hackathon: clima e alertas por cidade, doações via Mercado Pago (sandbox) e ranking gamificado | JavaScript · Tailwind · OpenWeather |
+| **[DIZE Jeans](https://github.com/matheuscassiano07/dize-jeans)** <br><sub>[ver no ar](https://dize-jeans.vercel.app)</sub> | Site de loja com catálogo filtrável, sacola no navegador e pedido pronto no WhatsApp | HTML · CSS · JavaScript |
+| **[Linnea](https://github.com/matheuscassiano07/linnea-site)** <br><sub>[ver no ar](https://matheuscassiano07.github.io/linnea-site/)</sub> | Site da Linnea, software empresarial que se adapta a cada operação e setor, com a assistente Lina | HTML · CSS · JavaScript |
+| **[Paola Bevilacqua](https://github.com/matheuscassiano07/paola-bevilacqua)** <br><sub>[ver no ar](https://paola-bevilacqua.vercel.app)</sub> | Site de psicóloga com terapia online e agendamento pelo WhatsApp | HTML · CSS · JavaScript |
+
+<sub>Outros: [Sentinela Elétrico](https://github.com/matheuscassiano07/electric-sentinel-ui) (protótipo de dashboard de carbono) · [UNIBET](https://github.com/matheuscassiano07/unibet-front) (front-end de estudo) · [Leitor de Texto](https://github.com/matheuscassiano07/Leitor-de-Texto-para-Deficientes-Visuais-AS) e [YOLOv11](https://github.com/matheuscassiano07/yolov11) (em início)</sub>
 
 ## Ferramentas
 
 **IA e dados**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white&labelColor=000000" alt="Python" />
+<img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white&labelColor=000000" alt="OpenAI" />
+<img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=claude&logoColor=white&labelColor=000000" alt="Claude" />
+<img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=langchain&logoColor=white&labelColor=000000" alt="LangChain" />
+<img src="https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=000000" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=white&labelColor=000000" alt="Pandas" />
 
 **Web**<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white&labelColor=000000" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white&labelColor=000000" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=000000" alt="Node.js" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=000000" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=000000" alt="Tailwind CSS" />
 
 **Nuvem e automação**<br>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=000000" alt="AWS" />
+<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white&labelColor=000000" alt="Docker" />
+<img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=000000" alt="SQLite" />
+<img src="https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=white&labelColor=000000" alt="n8n" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000" alt="Vercel" />
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white&labelColor=000000" alt="Git" />

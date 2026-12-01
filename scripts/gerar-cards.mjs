@@ -11,8 +11,12 @@ import { join } from "node:path";
 
 const USUARIO = process.env.USUARIO || "matheuscassiano07";
 const SAIDA = process.env.SAIDA || "saida";
-const NURBIE_REPO = (process.env.NURBIE_REPO || "matheuscassiano07/software-completo").split("/")[1];
-const NOMES = { "software-completo": "Nurbie" };
+// O repositório da Nurbie se chamava software-completo. O nome antigo continua
+// valendo para dados salvos antes da troca.
+const RENOMEADOS = { "software-completo": "nurbie" };
+const novoNome = (nome) => RENOMEADOS[nome] || nome;
+const NURBIE_REPO = novoNome((process.env.NURBIE_REPO || "matheuscassiano07/nurbie").split("/")[1]);
+const NOMES = { nurbie: "Nurbie" };
 const TOKEN_PADRAO = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
 const TOKEN_PESSOAL = process.env.PERFIL_TOKEN || process.env.NURBIE_TOKEN;
 if (!TOKEN_PADRAO && !TOKEN_PESSOAL) {
@@ -59,7 +63,7 @@ const { token: TOKEN, nodes } = await lerRepos();
 const frescos = nodes
   .filter((r) => !r.isFork)
   .map((r) => ({
-    nome: r.name,
+    nome: novoNome(r.name),
     privado: r.isPrivate,
     pushedAt: r.pushedAt,
     linguagem: r.primaryLanguage?.name || null,
@@ -122,7 +126,9 @@ try {
 // continuam com os últimos números conhecidos.
 let anteriores = {};
 try {
-  anteriores = JSON.parse(await readFile(join(SAIDA, "dados.json"), "utf8")).repos || {};
+  anteriores = Object.fromEntries(
+    Object.entries(JSON.parse(await readFile(join(SAIDA, "dados.json"), "utf8")).repos || {}).map(([k, r]) => [novoNome(k), { ...r, nome: novoNome(r.nome) }]),
+  );
 } catch {}
 const viuPrivados = [...frescos, ...colaboracoes].some((r) => r.privado);
 const repos = Object.fromEntries([...frescos, ...colaboracoes].map((r) => [r.nome, r]));
@@ -188,6 +194,10 @@ const topL = [...langs.entries()]
   .map(([nome, l]) => ({ nome, cor: l.cor, pct: (l.size / somaL) * 100 }))
   .sort((a, b) => b.pct - a.pct)
   .slice(0, 6);
+// Perfil em preto e branco: cada linguagem ganha um tom de cinza pela posição no ranking.
+const CINZAS = ["#f5f5f5", "#b5b5b5", "#8a8a8a", "#666666", "#4a4a4a", "#363636"];
+topL.forEach((l, i) => (l.cor = CINZAS[i]));
+const cinzaDe = (nome) => topL.find((l) => l.nome === nome)?.cor || "#4a4a4a";
 
 // ---------- desenho ----------
 const fmt = (n) => n.toLocaleString("pt-BR");
@@ -218,42 +228,38 @@ function relativo(iso) {
 const FONTE = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif";
 const ESTILO = `
   <style>
-    .bg{fill:#ffffff;stroke:#d8e1ec}
-    .tile{fill:#f6f8fa;stroke:#e5eaf0}
-    .t{font:600 15px ${FONTE};fill:#0f172a}
-    .nm{font:600 13px ${FONTE};fill:#0f172a}
-    .n{font:700 26px ${FONTE};fill:#0f172a}
-    .l{font:400 12px ${FONTE};fill:#57606a}
-    .s{font:400 11px ${FONTE};fill:#8b949e}
-    .trilho{fill:#eef2f7}
-    .ic{fill:none;stroke:#8b949e;stroke-width:1.4}
+    .bg{fill:url(#fundo);stroke:#1c1c1c}
+    .tile{fill:#0a0a0a;stroke:#1c1c1c}
+    .t{font:600 15px ${FONTE};fill:#fafafa;letter-spacing:.2px}
+    .nm{font:600 13px ${FONTE};fill:#ededed}
+    .n{font:700 26px ${FONTE};fill:#ffffff}
+    .l{font:400 12px ${FONTE};fill:#a3a3a3}
+    .s{font:400 11px ${FONTE};fill:#6b6b6b}
+    .trilho{fill:#141414}
+    .ic{fill:none;stroke:#8a8a8a;stroke-width:1.4}
     .fade{opacity:0;animation:in .7s ease forwards}
     .sobe{opacity:0;animation:sobe .7s cubic-bezier(.2,.7,.3,1) forwards}
     @keyframes in{to{opacity:1}}
     @keyframes sobe{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-    @media (prefers-color-scheme: dark){
-      .bg{fill:#0d1117;stroke:#30363d}
-      .tile{fill:#161b22;stroke:#262c36}
-      .t,.n,.nm{fill:#e6edf3}
-      .l{fill:#9da7b3}
-      .trilho{fill:#21262d}
-    }
     @media (prefers-reduced-motion: reduce){ .fade,.sobe{animation:none;opacity:1} }
   </style>
   <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#070707"/>
+    </linearGradient>
     <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/>
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#737373"/>
     </linearGradient>
     <linearGradient id="corre" x1="0" x2=".5" y1="0" y2="0" spreadMethod="reflect">
-      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/>
+      <stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#f5f5f5"/>
       <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1 0" dur="4s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>`;
 
-// Bolinha verde pulsando: mostra que o card é atualizado sozinho.
+// Bolinha branca pulsando: mostra que o card é atualizado sozinho.
 const aoVivo = (cx, cy) => `
-  <circle cx="${cx}" cy="${cy}" r="3.5" fill="#22c55e"/>
-  <circle cx="${cx}" cy="${cy}" r="3.5" fill="none" stroke="#22c55e" stroke-width="1.5">
+  <circle cx="${cx}" cy="${cy}" r="3.5" fill="#f5f5f5"/>
+  <circle cx="${cx}" cy="${cy}" r="3.5" fill="none" stroke="#f5f5f5" stroke-width="1.5">
     <animate attributeName="r" values="3.5;9" dur="2s" repeatCount="indefinite"/>
     <animate attributeName="stroke-opacity" values=".9;0" dur="2s" repeatCount="indefinite"/>
   </circle>`;
@@ -302,7 +308,7 @@ function cardResumo() {
     .join("");
   const divisores = itens
     .slice(1)
-    .map((_, i) => `<line x1="${24 + col * (i + 1)}" y1="58" x2="${24 + col * (i + 1)}" y2="124" stroke="#8b949e" stroke-opacity=".25"/>`)
+    .map((_, i) => `<line x1="${24 + col * (i + 1)}" y1="58" x2="${24 + col * (i + 1)}" y2="124" stroke="#ffffff" stroke-opacity=".08"/>`)
     .join("");
   const larg = W - 48;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Atividade no GitHub: ${fmt(totalCommits)} commits, ${fmt(totalPRs)} pull requests, ${totalRepos} repositórios">
@@ -351,7 +357,7 @@ function cardLinguagens() {
 }
 
 // Cadeado pequeno desenhado à mão (emoji não renderiza igual em todo lugar).
-const cadeado = (x, y) => `<g transform="translate(${x} ${y})"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8b949e"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>`;
+const cadeado = (x, y) => `<g transform="translate(${x} ${y})"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>`;
 
 function cardProjetos() {
   const projetos = lista
@@ -370,7 +376,7 @@ function cardProjetos() {
       const nx = x + 30 + (r.privado ? 14 : 0);
       return `<g class="sobe" style="animation-delay:${120 + i * 55}ms">
       <rect class="tile" x="${x}" y="${y}" width="${larg}" height="${ALT}" rx="10"/>
-      <circle cx="${x + 16}" cy="${y + 19}" r="5" fill="${r.cor}"/>
+      <circle cx="${x + 16}" cy="${y + 19}" r="5" fill="${cinzaDe(r.linguagem)}"/>
       ${r.privado ? cadeado(x + 28, y + 9) : ""}
       <text class="nm" x="${nx}" y="${y + 23}">${esc(corta(nome, r.privado ? 34 : 36))}</text>
       <text class="s" x="${x + 30}" y="${y + 40}">${esc(r.linguagem || "sem linguagem")} · ${esc(tipo)} · ${esc(relativo(r.pushedAt))}</text>
@@ -393,11 +399,11 @@ function seloNurbie() {
   const texto = partes.join("  ·  ");
   const W = Math.round(texto.length * 7 + 38), H = 26;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Nurbie: ${esc(partes.join(", "))}">
-  <defs><linearGradient id="g" x1="0" x2=".6" spreadMethod="reflect"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/>
+  <defs><linearGradient id="g" x1="0" x2=".6" spreadMethod="reflect"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#f5f5f5"/>
     <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1.2 0" dur="3s" repeatCount="indefinite"/></linearGradient></defs>
-  <rect x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="${(H - 1.5) / 2}" fill="#0d1117" stroke="url(#g)" stroke-width="1.5"/>
+  <rect x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="${(H - 1.5) / 2}" fill="#000000" stroke="url(#g)" stroke-width="1.5"/>
   ${aoVivo(15, H / 2)}
-  <text x="27" y="17.5" font-family="${FONTE}" font-size="12.5" font-weight="600" fill="#e6edf3" xml:space="preserve">${esc(texto)}</text>
+  <text x="27" y="17.5" font-family="${FONTE}" font-size="12.5" font-weight="600" fill="#f5f5f5" xml:space="preserve">${esc(texto)}</text>
 </svg>`;
 }
 
