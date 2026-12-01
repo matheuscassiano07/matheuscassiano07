@@ -27,12 +27,12 @@
   <text class="t" x="36" y="35">Linguagens mais usadas</text>
   <text class="s" x="816" y="35" text-anchor="end">repositórios públicos</text>
   <rect class="trilho" x="24" y="52" width="792" height="10" rx="5"/>
-  <g clip-path="url(#c)"><rect x="24" y="52" width="268.3921806318484" height="10" fill="#e34c26"/><rect x="292.3921806318484" y="52" width="198.65131182591543" height="10" fill="#3178c6"/><rect x="491.0434924577638" y="52" width="160.95619666200173" height="10" fill="#f1e05a"/><rect x="651.9996891197655" y="52" width="79.50982324163586" height="10" fill="#DA5B0B"/><rect x="731.5095123614014" y="52" width="73.51158524403839" height="10" fill="#663399"/><rect x="805.0210976054399" y="52" width="10.978902394560224" height="10" fill="#3572A5"/></g>
+  <g clip-path="url(#c)"><rect x="24" y="52" width="267.393420647722" height="10" fill="#e34c26"/><rect x="291.393420647722" y="52" width="197.91207650028537" height="10" fill="#3178c6"/><rect x="489.30549714800736" y="52" width="163.3044815394568" height="10" fill="#f1e05a"/><rect x="652.6099786874641" y="52" width="79.21394565827346" height="10" fill="#DA5B0B"/><rect x="731.8239243457376" y="52" width="73.23802872857432" height="10" fill="#663399"/><rect x="805.061953074312" y="52" width="10.938046925688134" height="10" fill="#3572A5"/></g>
   <g class="fade" style="animation-delay:0ms"><circle cx="29" cy="84" r="5" fill="#e34c26"/>
-        <text class="l" x="40" y="88"><tspan class="t" style="font-size:12px">HTML</tspan>  33,9%</text></g><g class="fade" style="animation-delay:70ms"><circle cx="293" cy="84" r="5" fill="#3178c6"/>
-        <text class="l" x="304" y="88"><tspan class="t" style="font-size:12px">TypeScript</tspan>  25,1%</text></g><g class="fade" style="animation-delay:140ms"><circle cx="557" cy="84" r="5" fill="#f1e05a"/>
-        <text class="l" x="568" y="88"><tspan class="t" style="font-size:12px">JavaScript</tspan>  20,3%</text></g><g class="fade" style="animation-delay:210ms"><circle cx="29" cy="106" r="5" fill="#DA5B0B"/>
+        <text class="l" x="40" y="88"><tspan class="t" style="font-size:12px">HTML</tspan>  33,8%</text></g><g class="fade" style="animation-delay:70ms"><circle cx="293" cy="84" r="5" fill="#3178c6"/>
+        <text class="l" x="304" y="88"><tspan class="t" style="font-size:12px">TypeScript</tspan>  25,0%</text></g><g class="fade" style="animation-delay:140ms"><circle cx="557" cy="84" r="5" fill="#f1e05a"/>
+        <text class="l" x="568" y="88"><tspan class="t" style="font-size:12px">JavaScript</tspan>  20,6%</text></g><g class="fade" style="animation-delay:210ms"><circle cx="29" cy="106" r="5" fill="#DA5B0B"/>
         <text class="l" x="40" y="110"><tspan class="t" style="font-size:12px">Jupyter Notebook</tspan>  10,0%</text></g><g class="fade" style="animation-delay:280ms"><circle cx="293" cy="106" r="5" fill="#663399"/>
-        <text class="l" x="304" y="110"><tspan class="t" style="font-size:12px">CSS</tspan>  9,3%</text></g><g class="fade" style="animation-delay:350ms"><circle cx="557" cy="106" r="5" fill="#3572A5"/>
+        <text class="l" x="304" y="110"><tspan class="t" style="font-size:12px">CSS</tspan>  9,2%</text></g><g class="fade" style="animation-delay:350ms"><circle cx="557" cy="106" r="5" fill="#3572A5"/>
         <text class="l" x="568" y="110"><tspan class="t" style="font-size:12px">Python</tspan>  1,4%</text></g>
 </svg>
