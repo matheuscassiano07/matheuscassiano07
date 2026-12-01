@@ -37,7 +37,7 @@ Sou desenvolvedor com base forte em **Python** e **automação de processos**. H
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
-| **[Nurbie](https://nurbie.com.br)** <br><sub>código privado</sub> | <a href="https://nurbie.com.br"><img src="https://raw.githubusercontent.com/matheuscassiano07/matheuscassiano07/cards/nurbie.svg" alt="Pull requests e commits da Nurbie" /></a><br>CRM para obras e atendimento com IA, multiempresa, com assistente que entende a operação de cada cliente | Node.js · SQLite · Docker · Claude |
+| **[Nurbie](https://github.com/matheuscassiano07/nurbie)** <br><sub>código privado · <a href="https://nurbie.com.br">site</a></sub> | <a href="https://github.com/matheuscassiano07/nurbie"><img src="https://raw.githubusercontent.com/matheuscassiano07/matheuscassiano07/cards/nurbie.svg" alt="Pull requests e commits da Nurbie" /></a><br>CRM para obras e atendimento com IA, multiempresa, com assistente que entende a operação de cada cliente | Python · FastAPI · PostgreSQL · React |
 | **[NOIR](https://github.com/matheuscassiano07/noir-fraud-risk-intelligence)** | Detecção de fraude no dataset PaySim (6,3 milhões de transações) com Random Forest, score de risco de 0 a 100 e grafo de contas ligadas | Python · scikit-learn · NetworkX |
 | **[Jarvis](https://github.com/matheuscassiano07/jarvis)** | Assistente pessoal por voz para Windows: Llama 3.3 via Groq, busca na web, leitura da tela com OCR e controle do desktop | Python · Groq · Tesseract |
 
