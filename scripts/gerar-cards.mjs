@@ -204,7 +204,6 @@ async function seloNurbie() {
     r = (await gql(
       `query($o:String!,$n:String!){ repository(owner:$o,name:$n){
         prs: pullRequests{ totalCount }
-        mesclados: pullRequests(states:MERGED){ totalCount }
         defaultBranchRef{ target{ ... on Commit{ history{ totalCount } } } }
       } }`,
       { o: owner, n: name },
@@ -215,16 +214,15 @@ async function seloNurbie() {
   }
   const partes = [
     `${fmt(r.prs.totalCount)} PRs`,
-    `${fmt(r.mesclados.totalCount)} mesclados`,
     `${fmt(r.defaultBranchRef.target.history.totalCount)} commits`,
   ];
   const texto = partes.join("  ·  ");
-  const W = Math.round(texto.length * 6.4 + 30), H = 24;
+  const W = Math.round(texto.length * 7 + 34), H = 26;
   await writeFile("assets/nurbie.svg", `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Nurbie: ${esc(partes.join(", "))}">
   <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
   <rect x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="${(H - 1.5) / 2}" fill="#0d1117" stroke="url(#g)" stroke-width="1.5"/>
-  <circle cx="13" cy="${H / 2}" r="3.5" fill="url(#g)"/>
-  <text x="23" y="16" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3" xml:space="preserve">${esc(texto)}</text>
+  <circle cx="14" cy="${H / 2}" r="3.5" fill="url(#g)"/>
+  <text x="24" y="17.5" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" xml:space="preserve">${esc(texto)}</text>
 </svg>`);
   console.log("Nurbie:", texto);
 }

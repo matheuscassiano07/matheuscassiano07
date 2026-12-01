@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="331" height="24" viewBox="0 0 331 24" role="img" aria-label="Nurbie: 1.130 PRs, 1.052 mesclados, 3.430 commits">
+<svg xmlns="http://www.w3.org/2000/svg" width="223" height="26" viewBox="0 0 223 26" role="img" aria-label="Nurbie: 1.130 PRs, 3.430 commits">
   <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
-  <rect x=".75" y=".75" width="329.5" height="22.5" rx="11.25" fill="#0d1117" stroke="url(#g)" stroke-width="1.5"/>
-  <circle cx="13" cy="12" r="3.5" fill="url(#g)"/>
-  <text x="23" y="16" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3" xml:space="preserve">1.130 PRs  ·  1.052 mesclados  ·  3.430 commits</text>
+  <rect x=".75" y=".75" width="221.5" height="24.5" rx="12.25" fill="#0d1117" stroke="url(#g)" stroke-width="1.5"/>
+  <circle cx="14" cy="13" r="3.5" fill="url(#g)"/>
+  <text x="24" y="17.5" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" xml:space="preserve">1.130 PRs  ·  3.430 commits</text>
 </svg>
