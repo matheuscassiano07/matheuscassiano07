@@ -40,14 +40,12 @@ const base = await gql(
 const u = base.user;
 
 let totalContrib = 0;
-let totalCommits = 0;
-let totalPRs = 0;
 const dias = new Map();
 for (const ano of u.contributionsCollection.contributionYears) {
   const d = await gql(
     `query($login:String!,$from:DateTime!,$to:DateTime!){
       user(login:$login){ contributionsCollection(from:$from,to:$to){
-        totalCommitContributions restrictedContributionsCount totalPullRequestContributions
+        totalCommitContributions
         contributionCalendar{ totalContributions weeks{ contributionDays{ date contributionCount } } }
       } }
     }`,
@@ -55,8 +53,6 @@ for (const ano of u.contributionsCollection.contributionYears) {
   );
   const c = d.user.contributionsCollection;
   totalContrib += c.contributionCalendar.totalContributions;
-  totalCommits += c.totalCommitContributions + c.restrictedContributionsCount;
-  totalPRs += c.totalPullRequestContributions;
   for (const w of c.contributionCalendar.weeks)
     for (const dia of w.contributionDays) dias.set(dia.date, dia.contributionCount);
 }
@@ -77,6 +73,7 @@ for (let i = ordem.indexOf(hoje) >= 0 ? ordem.indexOf(hoje) : ordem.length - 1; 
   else if (ordem[i] === hoje) continue;
   else break;
 }
+const diasAtivos = ordem.filter((d) => d <= hoje && dias.get(d) > 0).length;
 const umAnoAtras = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
 const ultimoAno = ordem.filter((d) => d > umAnoAtras && d <= hoje).reduce((s, d) => s + dias.get(d), 0);
 
@@ -133,8 +130,8 @@ function cardResumo() {
   const itens = [
     [fmt(totalContrib), "contribuições no total"],
     [fmt(ultimoAno), "no último ano"],
-    [fmt(totalCommits), "commits"],
-    [`${atual} ${atual === 1 ? "dia" : "dias"}`, `sequência atual (maior: ${maior})`],
+    [fmt(diasAtivos), "dias com contribuição"],
+    [`${maior} dias`, "maior sequência seguida"],
     [fmt(u.todos.totalCount), "repositórios públicos"],
   ];
   const col = (W - 48) / itens.length;
@@ -197,4 +194,4 @@ function cardLinguagens() {
 await mkdir("assets", { recursive: true });
 await writeFile("assets/resumo.svg", cardResumo());
 await writeFile("assets/linguagens.svg", cardLinguagens());
-console.log({ totalContrib, ultimoAno, totalCommits, totalPRs, atual, maior, repos: u.todos.totalCount, estrelas, topL: topL.map((l) => `${l.nome} ${l.pct.toFixed(1)}%`) });
+console.log({ totalContrib, ultimoAno, diasAtivos, atual, maior, repos: u.todos.totalCount, estrelas, topL: topL.map((l) => `${l.nome} ${l.pct.toFixed(1)}%`) });
