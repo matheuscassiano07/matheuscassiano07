@@ -1,41 +1,57 @@
-name: Atualizar cards do perfil
+name: Atualiza cards do perfil
 
 on:
   schedule:
-    - cron: "0 9 * * *" # todo dia, 6h no horário de Brasília
+    - cron: "*/10 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/cards.yml"]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/cards.yml"
 
 permissions:
   contents: write
 
 concurrency:
   group: cards
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   cards:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Gerar cards
-        run: node scripts/gerar-cards.mjs
+
+      - name: Traz os cards anteriores
+        run: |
+          mkdir -p saida
+          if git fetch -q --depth=1 origin cards; then
+            git archive FETCH_HEAD | tar -x -C saida
+          fi
+
+      - name: Gera os cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PERFIL_TOKEN: ${{ secrets.PERFIL_TOKEN }}
           NURBIE_TOKEN: ${{ secrets.NURBIE_TOKEN }}
-      - name: Salvar se mudou
+          SAIDA: saida
+        run: node scripts/gerar-cards.mjs
+
+      - name: Publica no branch cards
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet -- assets; then
-            echo "Nada mudou."
-            exit 0
-          fi
+          cd saida
+          rm -rf .git
+          git init -q -b cards
           git config user.name "github-actions[bot]"
-          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git add assets
-          git commit -m "Atualiza cards do perfil"
-          git push
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Atualiza cards"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cards

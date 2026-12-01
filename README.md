@@ -12,7 +12,7 @@
 
 Sou desenvolvedor com base forte em **Python** e **automação de processos**. Hoje trabalho com **IA generativa (LLMs e RAG)** e **nuvem (AWS)** para criar sistemas que resolvem problemas reais de negócio: de sites que vendem pelo WhatsApp a um CRM com assistente de IA.
 
-- 🔭 **Construindo agora:** o [Nurbie](https://app.nurbie.com.br), CRM para obras e atendimento com IA
+- 🔭 **Construindo agora:** o [Nurbie](https://nurbie.com.br), CRM para obras e atendimento com IA
 - 🤖 **Foco:** aplicações com LLMs, RAG e automações com n8n
 - 🌱 **Aprendendo:** arquitetura de infraestrutura em nuvem e deploy serverless
 - 🇧🇷 **Onde:** Brasil
@@ -20,19 +20,22 @@ Sou desenvolvedor com base forte em **Python** e **automação de processos**. H
 ## Números
 
 <p align="center">
-  <img src="assets/resumo.svg" width="100%" alt="Resumo de atividade no GitHub" />
+  <img src="https://raw.githubusercontent.com/matheuscassiano07/matheuscassiano07/cards/resumo.svg" width="100%" alt="Atividade no GitHub: commits, pull requests e repositórios somando todos os projetos" />
 </p>
 <p align="center">
-  <img src="assets/linguagens.svg" width="100%" alt="Linguagens mais usadas nos repositórios públicos" />
+  <img src="https://raw.githubusercontent.com/matheuscassiano07/matheuscassiano07/cards/linguagens.svg" width="100%" alt="Linguagens mais usadas em todos os repositórios" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/matheuscassiano07/matheuscassiano07/cards/projetos.svg" width="100%" alt="Todos os projetos, com commits e pull requests de cada um" />
 </p>
 
-<sub>Os cards são gerados por um GitHub Action deste repositório e atualizados todo dia. As contribuições incluem as de repositórios privados.</sub>
+<sub>Os números somam todos os repositórios, inclusive os privados, e são recalculados por um GitHub Action a cada 10 minutos. O código dos projetos privados não fica visível, só o trabalho feito neles.</sub>
 
 ## Projetos em destaque
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
-| **[Nurbie](https://app.nurbie.com.br)** <br><sub>código privado</sub> | <img src="assets/nurbie.svg" alt="Pull requests e commits da Nurbie" /><br>CRM para obras e atendimento com IA, multiempresa, com assistente que entende a operação de cada cliente | Node.js · SQLite · Docker · Claude |
+| **[Nurbie](https://nurbie.com.br)** <br><sub>código privado</sub> | <a href="https://nurbie.com.br"><img src="https://raw.githubusercontent.com/matheuscassiano07/matheuscassiano07/cards/nurbie.svg" alt="Pull requests e commits da Nurbie" /></a><br>CRM para obras e atendimento com IA, multiempresa, com assistente que entende a operação de cada cliente | Node.js · SQLite · Docker · Claude |
 | **[Caça Fumaça (ODS 13)](https://github.com/matheuscassiano07/ODS13-Weather-Tracker)** <br><sub>[ver no ar](https://hackaton-coral.vercel.app)</sub> | Monitoramento climático em tempo real e alertas de desastres, com doações gamificadas via Mercado Pago | JavaScript · Tailwind · OpenWeather |
 | **[Noir: Fraud Risk Intelligence](https://github.com/matheuscassiano07/noir-fraud-risk-intelligence)** | Sistema de Machine Learning para detectar lavagem de dinheiro em mais de 6 milhões de transações | Python · scikit-learn · Random Forest |
 | **[J.A.R.V.I.S.](https://github.com/matheuscassiano07/jarvis)** | Assistente de voz e visão para automação do desktop | Python · Groq (Llama 3) · n8n |
