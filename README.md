@@ -19,6 +19,8 @@ Sou desenvolvedor com base forte em **Python** e **automação de processos**. H
 - 🌱 **Aprendendo:** arquitetura de infraestrutura em nuvem e deploy serverless
 - 🇧🇷 **Onde:** Brasil
 
+<br clear="right" />
+
 ## Números
 
 <p align="center">
