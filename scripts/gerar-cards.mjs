@@ -228,8 +228,8 @@ function relativo(iso) {
 const FONTE = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif";
 const ESTILO = `
   <style>
-    .bg{fill:url(#fundo);stroke:#1c1c1c}
-    .tile{fill:#0a0a0a;stroke:#1c1c1c}
+    .bg{fill:#000000;stroke:none}
+    .tile{fill:#000000;stroke:#141414}
     .t{font:600 15px ${FONTE};fill:#fafafa;letter-spacing:.2px}
     .nm{font:600 13px ${FONTE};fill:#ededed}
     .n{font:700 26px ${FONTE};fill:#ffffff}
