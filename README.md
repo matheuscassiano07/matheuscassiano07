@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Matheus Cassiano: Python, IA generativa e RAG, automações com n8n e AWS" />
+  <img src="assets/banner-avatar.svg" width="100%" alt="Matheus Cassiano: Python, IA generativa e RAG, automações com n8n e AWS" />
 </p>
 
 <p align="center">
