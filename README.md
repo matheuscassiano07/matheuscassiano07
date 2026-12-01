@@ -32,7 +32,7 @@ Sou desenvolvedor com base forte em **Python** e **automação de processos**. H
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
-| **[Nurbie](https://app.nurbie.com.br)** <br><sub>código privado</sub> | CRM para obras e atendimento com IA, multiempresa, com assistente que entende a operação de cada cliente | Node.js · SQLite · Docker · Claude |
+| **[Nurbie](https://app.nurbie.com.br)** <br><img src="assets/nurbie.svg" height="22" alt="Pull requests e commits da Nurbie" /> <br><sub>código privado</sub> | CRM para obras e atendimento com IA, multiempresa, com assistente que entende a operação de cada cliente | Node.js · SQLite · Docker · Claude |
 | **[Caça Fumaça (ODS 13)](https://github.com/matheuscassiano07/ODS13-Weather-Tracker)** <br><sub>[ver no ar](https://hackaton-coral.vercel.app)</sub> | Monitoramento climático em tempo real e alertas de desastres, com doações gamificadas via Mercado Pago | JavaScript · Tailwind · OpenWeather |
 | **[Noir: Fraud Risk Intelligence](https://github.com/matheuscassiano07/noir-fraud-risk-intelligence)** | Sistema de Machine Learning para detectar lavagem de dinheiro em mais de 6 milhões de transações | Python · scikit-learn · Random Forest |
 | **[J.A.R.V.I.S.](https://github.com/matheuscassiano07/jarvis)** | Assistente de voz e visão para automação do desktop | Python · Groq (Llama 3) · n8n |

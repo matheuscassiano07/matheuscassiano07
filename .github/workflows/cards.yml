@@ -27,6 +27,7 @@ jobs:
         run: node scripts/gerar-cards.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NURBIE_TOKEN: ${{ secrets.NURBIE_TOKEN }}
       - name: Salvar se mudou
         run: |
           if git diff --quiet -- assets; then

@@ -11,10 +11,10 @@ if (!TOKEN) {
   process.exit(1);
 }
 
-async function gql(query, variables = {}) {
+async function gql(query, variables = {}, token = TOKEN) {
   const r = await fetch("https://api.github.com/graphql", {
     method: "POST",
-    headers: { Authorization: `bearer ${TOKEN}`, "Content-Type": "application/json", "User-Agent": "cards-perfil" },
+    headers: { Authorization: `bearer ${token}`, "Content-Type": "application/json", "User-Agent": "cards-perfil" },
     body: JSON.stringify({ query, variables }),
   });
   const j = await r.json();
@@ -191,7 +191,46 @@ function cardLinguagens() {
 </svg>`;
 }
 
+// Selo da Nurbie: o código é privado, então o token padrão do Action não enxerga.
+// Precisa do secret NURBIE_TOKEN (token só de leitura daquele repositório).
+// Sem ele, o selo atual fica como está.
+const NURBIE_REPO = process.env.NURBIE_REPO || "matheuscassiano07/software-completo";
+async function seloNurbie() {
+  const tk = process.env.NURBIE_TOKEN;
+  if (!tk) return console.log("NURBIE_TOKEN ausente: selo da Nurbie mantido.");
+  const [owner, name] = NURBIE_REPO.split("/");
+  let r;
+  try {
+    r = (await gql(
+      `query($o:String!,$n:String!){ repository(owner:$o,name:$n){
+        prs: pullRequests{ totalCount }
+        mesclados: pullRequests(states:MERGED){ totalCount }
+        defaultBranchRef{ target{ ... on Commit{ history{ totalCount } } } }
+      } }`,
+      { o: owner, n: name },
+      tk,
+    )).repository;
+  } catch (e) {
+    return console.warn("Não deu para ler a Nurbie, selo mantido:", e.message);
+  }
+  const partes = [
+    `${fmt(r.prs.totalCount)} PRs`,
+    `${fmt(r.mesclados.totalCount)} mesclados`,
+    `${fmt(r.defaultBranchRef.target.history.totalCount)} commits`,
+  ];
+  const texto = partes.join("  ·  ");
+  const W = Math.round(texto.length * 6.4 + 30), H = 24;
+  await writeFile("assets/nurbie.svg", `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Nurbie: ${esc(partes.join(", "))}">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+  <rect x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="${(H - 1.5) / 2}" fill="#0d1117" stroke="url(#g)" stroke-width="1.5"/>
+  <circle cx="13" cy="${H / 2}" r="3.5" fill="url(#g)"/>
+  <text x="23" y="16" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3" xml:space="preserve">${esc(texto)}</text>
+</svg>`);
+  console.log("Nurbie:", texto);
+}
+
 await mkdir("assets", { recursive: true });
 await writeFile("assets/resumo.svg", cardResumo());
 await writeFile("assets/linguagens.svg", cardLinguagens());
+await seloNurbie();
 console.log({ totalContrib, ultimoAno, diasAtivos, atual, maior, repos: u.todos.totalCount, estrelas, topL: topL.map((l) => `${l.nome} ${l.pct.toFixed(1)}%`) });
