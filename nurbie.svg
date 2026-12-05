@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="171" height="26" viewBox="0 0 171 26" role="img" aria-label="Nurbie: 0 PRs, 1 commits">
+  <defs><linearGradient id="g" x1="0" x2=".6" spreadMethod="reflect"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#f5f5f5"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1.2 0" dur="3s" repeatCount="indefinite"/></linearGradient></defs>
+  <rect x=".75" y=".75" width="169.5" height="24.5" rx="12.25" fill="#000000" stroke="url(#g)" stroke-width="1.5"/>
+  
+  <circle cx="15" cy="13" r="3.5" fill="#f5f5f5"/>
+  <circle cx="15" cy="13" r="3.5" fill="none" stroke="#f5f5f5" stroke-width="1.5">
+    <animate attributeName="r" values="3.5;9" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values=".9;0" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="27" y="17.5" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f5f5f5" xml:space="preserve">0 PRs  ·  1 commits</text>
+</svg>
