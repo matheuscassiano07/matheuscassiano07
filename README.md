@@ -6,12 +6,18 @@
 
 ## Sobre mim
 
-Sou desenvolvedor com base forte em **Python** e **automação de processos**. Hoje trabalho com **IA generativa (LLMs)** e **nuvem (AWS)** para criar sistemas que resolvem problemas reais de negócio: de sites que vendem pelo WhatsApp a um CRM com assistente de IA.
+Sou desenvolvedor em início de carreira, técnico em Informática, com conhecimentos em **Python**, **automação de processos**, **desenvolvimento de sistemas** e **AWS**.
+Atualmente, direciono meus estudos e minha evolução profissional para **Cloud Computing**, **Cybersecurity** e **DevSecOps**, buscando construir uma base sólida em desenvolvimento de software, infraestrutura, segurança e arquitetura de sistemas.
 
-- 🔭 **Construindo agora:** o [Nurbie](https://nurbie.com.br), CRM para obras e atendimento com IA
-- 🤖 **Foco:** aplicações com LLMs e infraestrutura em nuvem
-- 🌱 **Aprendendo:** arquitetura de infraestrutura em nuvem e deploy serverless
-- 🇧🇷 **Onde:** Brasil
+- 🔭 **Desenvolvendo:** [Nurbie](https://nurbie.com.br/), plataforma de gestão de obras e projetos com inteligência artificial.
+- 🎯 **Foco profissional:** Cloud Security, DevSecOps e Cloud Architecture.
+- 💻 **Estudando:** Python, Java, Go, SQL, Linux, redes, Docker, Kubernetes, Terraform e CI/CD.
+- ☁️ **Preparação:** AWS Certified Solutions Architect – Associate.
+- 📚 **Evoluindo em:** algoritmos, estruturas de dados, testes automatizados e System Design.
+- 🌎 **Idiomas:** português nativo e inglês em desenvolvimento.
+- 🇧🇷 **Localização:** São José dos Campos, SP, Brasil.
+
+Acredito no aprendizado contínuo, na prática e na construção de soluções que resolvam problemas reais. Busco desenvolver autonomia técnica e aprofundar meus conhecimentos por meio de projetos, laboratórios e certificações.
 
 ## Números
 
