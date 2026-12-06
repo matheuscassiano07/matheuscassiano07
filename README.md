@@ -31,13 +31,6 @@ Sou desenvolvedor com base forte em **Python** e **automação de processos**. H
 | **[NOIR](https://github.com/matheuscassiano07/noir-fraud-risk-intelligence)** | Detecção de fraude no dataset PaySim (6,3 milhões de transações) com Random Forest, score de risco de 0 a 100 e grafo de contas ligadas | Python · scikit-learn · NetworkX |
 | **[Jarvis](https://github.com/matheuscassiano07/jarvis)** | Assistente pessoal por voz para Windows: Llama 3.3 via Groq, busca na web, leitura da tela com OCR e controle do desktop | Python · Groq · Tesseract |
 
-### Sistemas e automações
-
-| Projeto | O que é | Stack |
-| --- | --- | --- |
-| **[Propostas Bevilacqua](https://github.com/matheuscassiano07/apresentacao-final)** <br><sub>[ver no ar](https://bevilacqua.vercel.app)</sub> | Sistema de propostas para um escritório de arquitetura: link para o cliente, exportação em PDF e minutas de contrato | Next.js · React · TypeScript |
-| **[Minutas automáticas](https://github.com/matheuscassiano07/automacao-minuta-bevilacqua)** | Formulário que calcula os valores e gera o contrato em PDF a partir de um modelo LaTeX | Python · Flask · LaTeX · Docker |
-
 
 ## Stack
 
