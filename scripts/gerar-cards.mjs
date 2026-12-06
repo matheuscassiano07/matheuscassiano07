@@ -138,8 +138,8 @@ for (const [nome, r] of Object.entries(anteriores)) {
 }
 const lista = Object.values(repos);
 
-const totalCommits = lista.reduce((s, r) => s + r.commits, 0);
-const totalPRs = lista.reduce((s, r) => s + r.prs, 0);
+let totalCommits = lista.reduce((s, r) => s + r.commits, 0);
+let totalPRs = lista.reduce((s, r) => s + r.prs, 0);
 const totalRepos = lista.length;
 const privados = lista.filter((r) => r.privado).length;
 const colabs = lista.filter((r) => r.colab).length;
@@ -151,22 +151,33 @@ const base = await gql(
   TOKEN,
 );
 const u = base.user;
-let totalContrib = 0;
+let totalContrib = 0, commitsCal = 0, prsCal = 0, privadasCal = 0;
 const dias = new Map();
 for (const ano of u.contributionsCollection.contributionYears) {
   const d = await gql(
     `query($login:String!,$from:DateTime!,$to:DateTime!){
       user(login:$login){ contributionsCollection(from:$from,to:$to){
+        totalCommitContributions totalPullRequestContributions restrictedContributionsCount
         contributionCalendar{ totalContributions weeks{ contributionDays{ date contributionCount } } }
       } }
     }`,
     { login: USUARIO, from: `${ano}-01-01T00:00:00Z`, to: `${ano}-12-31T23:59:59Z` },
     TOKEN,
   );
-  const c = d.user.contributionsCollection.contributionCalendar;
+  const cc = d.user.contributionsCollection;
+  commitsCal += cc.totalCommitContributions;
+  prsCal += cc.totalPullRequestContributions;
+  privadasCal += cc.restrictedContributionsCount;
+  const c = cc.contributionCalendar;
   totalContrib += c.totalContributions;
   for (const w of c.weeks) for (const dia of w.contributionDays) dias.set(dia.date, dia.contributionCount);
 }
+// O calendário conta commits e PRs em qualquer branch e repositório. Com um
+// PERFIL_TOKEN (repo + read:user) ele inclui os privados; sem ele os privados
+// viram "contribuições privadas" sem tipo, e não dá para separar commit de PR.
+// A soma por repositório só vê a branch principal, então fica bem abaixo do real.
+totalCommits = Math.max(totalCommits, commitsCal);
+totalPRs = Math.max(totalPRs, prsCal);
 const ordem = [...dias.keys()].sort();
 const hoje = new Date().toISOString().slice(0, 10);
 let maior = 0, corrida = 0;
@@ -195,7 +206,7 @@ const topL = [...langs.entries()]
   .sort((a, b) => b.pct - a.pct)
   .slice(0, 6);
 // Perfil em preto e branco: cada linguagem ganha um tom de cinza pela posição no ranking.
-const CINZAS = ["#f5f5f5", "#b5b5b5", "#8a8a8a", "#666666", "#4a4a4a", "#363636"];
+const CINZAS = ["#116329", "#2da44e", "#4ac26b", "#7ad48f", "#aceebb", "#818b98"];
 topL.forEach((l, i) => (l.cor = CINZAS[i]));
 const cinzaDe = (nome) => topL.find((l) => l.nome === nome)?.cor || "#4a4a4a";
 
@@ -228,15 +239,19 @@ function relativo(iso) {
 const FONTE = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif";
 const ESTILO = `
   <style>
-    .bg{fill:#000000;stroke:none}
-    .tile{fill:#000000;stroke:#141414}
-    .t{font:600 15px ${FONTE};fill:#fafafa;letter-spacing:.2px}
-    .nm{font:600 13px ${FONTE};fill:#ededed}
-    .n{font:700 26px ${FONTE};fill:#ffffff}
-    .l{font:400 12px ${FONTE};fill:#a3a3a3}
-    .s{font:400 11px ${FONTE};fill:#6b6b6b}
-    .trilho{fill:#141414}
-    .ic{fill:none;stroke:#8a8a8a;stroke-width:1.4}
+    .bg{fill:none;stroke:none}
+    .tile{fill:none;stroke:#d1d9e0}
+    .t{font:600 15px ${FONTE};fill:#1f2328;letter-spacing:.2px}
+    .nm{font:600 13px ${FONTE};fill:#1f2328}
+    .n{font:700 26px ${FONTE};fill:#1f2328}
+    .l{font:400 12px ${FONTE};fill:#59636e}
+    .s{font:400 11px ${FONTE};fill:#818b98}
+    .trilho{fill:#eff2f5}
+    .ic{fill:none;stroke:#818b98;stroke-width:1.4}
+    @media (prefers-color-scheme: dark){
+      .tile{stroke:#3d444d} .t,.nm,.n{fill:#f0f6fc} .l{fill:#9198a1} .s{fill:#656c76}
+      .trilho{fill:#151b23} .ic{stroke:#656c76}
+    }
     .fade{opacity:0;animation:in .7s ease forwards}
     .sobe{opacity:0;animation:sobe .7s cubic-bezier(.2,.7,.3,1) forwards}
     @keyframes in{to{opacity:1}}
@@ -245,21 +260,21 @@ const ESTILO = `
   </style>
   <defs>
     <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#070707"/>
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#737373"/>
+      <stop offset="0" stop-color="#2da44e"/><stop offset="1" stop-color="#818b98"/>
     </linearGradient>
     <linearGradient id="corre" x1="0" x2=".5" y1="0" y2="0" spreadMethod="reflect">
-      <stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#f5f5f5"/>
+      <stop offset="0" stop-color="#aceebb"/><stop offset="1" stop-color="#2da44e"/>
       <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1 0" dur="4s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>`;
 
 // Bolinha branca pulsando: mostra que o card é atualizado sozinho.
 const aoVivo = (cx, cy) => `
-  <circle cx="${cx}" cy="${cy}" r="3.5" fill="#f5f5f5"/>
-  <circle cx="${cx}" cy="${cy}" r="3.5" fill="none" stroke="#f5f5f5" stroke-width="1.5">
+  <circle cx="${cx}" cy="${cy}" r="3.5" fill="#2da44e"/>
+  <circle cx="${cx}" cy="${cy}" r="3.5" fill="none" stroke="#2da44e" stroke-width="1.5">
     <animate attributeName="r" values="3.5;9" dur="2s" repeatCount="indefinite"/>
     <animate attributeName="stroke-opacity" values=".9;0" dur="2s" repeatCount="indefinite"/>
   </circle>`;
@@ -308,7 +323,7 @@ function cardResumo() {
     .join("");
   const divisores = itens
     .slice(1)
-    .map((_, i) => `<line x1="${24 + col * (i + 1)}" y1="58" x2="${24 + col * (i + 1)}" y2="124" stroke="#ffffff" stroke-opacity=".08"/>`)
+    .map((_, i) => `<line x1="${24 + col * (i + 1)}" y1="58" x2="${24 + col * (i + 1)}" y2="124" stroke="#818b98" stroke-opacity=".2"/>`)
     .join("");
   const larg = W - 48;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Atividade no GitHub: ${fmt(totalCommits)} commits, ${fmt(totalPRs)} pull requests, ${totalRepos} repositórios">
@@ -399,11 +414,11 @@ function seloNurbie() {
   const texto = partes.join("  ·  ");
   const W = Math.round(texto.length * 7 + 38), H = 26;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Nurbie: ${esc(partes.join(", "))}">
-  <defs><linearGradient id="g" x1="0" x2=".6" spreadMethod="reflect"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#f5f5f5"/>
+  <defs><linearGradient id="g" x1="0" x2=".6" spreadMethod="reflect"><stop offset="0" stop-color="#aceebb"/><stop offset="1" stop-color="#2da44e"/>
     <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1.2 0" dur="3s" repeatCount="indefinite"/></linearGradient></defs>
-  <rect x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="${(H - 1.5) / 2}" fill="#000000" stroke="url(#g)" stroke-width="1.5"/>
+  <rect x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="${(H - 1.5) / 2}" fill="none" stroke="url(#g)" stroke-width="1.5"/>
   ${aoVivo(15, H / 2)}
-  <text x="27" y="17.5" font-family="${FONTE}" font-size="12.5" font-weight="600" fill="#f5f5f5" xml:space="preserve">${esc(texto)}</text>
+  <text x="27" y="17.5" font-family="${FONTE}" font-size="12.5" font-weight="600" fill="#2da44e" xml:space="preserve">${esc(texto)}</text>
 </svg>`;
 }
 
