@@ -1,0 +1,436 @@
+{
+ "atualizadoEm": "2026-12-06T16:36:13.016Z",
+ "repos": {
+  "matheuscassiano07": {
+   "nome": "matheuscassiano07",
+   "privado": false,
+   "pushedAt": "2026-12-06T16:25:14Z",
+   "linguagem": "JavaScript",
+   "cor": "#f1e05a",
+   "commits": 33,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 20845
+    }
+   ]
+  },
+  "nurbie": {
+   "nome": "nurbie",
+   "privado": false,
+   "pushedAt": "2026-12-01T18:27:52Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 1,
+   "prs": 0,
+   "langs": []
+  },
+  "noir-fraud-risk-intelligence": {
+   "nome": "noir-fraud-risk-intelligence",
+   "privado": false,
+   "pushedAt": "2026-12-01T18:19:08Z",
+   "linguagem": "Jupyter Notebook",
+   "cor": "#DA5B0B",
+   "commits": 18,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Jupyter Notebook",
+     "cor": "#DA5B0B",
+     "size": 2309564
+    }
+   ]
+  },
+  "automacao-minuta-bevilacqua": {
+   "nome": "automacao-minuta-bevilacqua",
+   "privado": false,
+   "pushedAt": "2026-12-01T18:19:05Z",
+   "linguagem": "TeX",
+   "cor": "#3D6117",
+   "commits": 7,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TeX",
+     "cor": "#3D6117",
+     "size": 18442
+    },
+    {
+     "nome": "Python",
+     "cor": "#3572A5",
+     "size": 11152
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 7872
+    },
+    {
+     "nome": "Dockerfile",
+     "cor": "#384d54",
+     "size": 971
+    }
+   ]
+  },
+  "jarvis": {
+   "nome": "jarvis",
+   "privado": false,
+   "pushedAt": "2026-12-01T18:19:02Z",
+   "linguagem": "Python",
+   "cor": "#3572A5",
+   "commits": 8,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Python",
+     "cor": "#3572A5",
+     "size": 20739
+    }
+   ]
+  },
+  "Leitor-de-Texto-para-Deficientes-Visuais-AS": {
+   "nome": "Leitor-de-Texto-para-Deficientes-Visuais-AS",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:49:13Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 2,
+   "prs": 0,
+   "langs": []
+  },
+  "ODS13-Weather-Tracker": {
+   "nome": "ODS13-Weather-Tracker",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:49:10Z",
+   "linguagem": "JavaScript",
+   "cor": "#f1e05a",
+   "commits": 30,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 18611
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 10132
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 6908
+    }
+   ]
+  },
+  "apresentacao-final": {
+   "nome": "apresentacao-final",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:49:07Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 37,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 399016
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 76761
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 29073
+    },
+    {
+     "nome": "TeX",
+     "cor": "#3D6117",
+     "size": 18442
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 594
+    }
+   ]
+  },
+  "dize-jeans": {
+   "nome": "dize-jeans",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:49:01Z",
+   "linguagem": "CSS",
+   "cor": "#663399",
+   "commits": 2,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 59764
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 52981
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 50238
+    }
+   ]
+  },
+  "electric-sentinel-ui": {
+   "nome": "electric-sentinel-ui",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:48:58Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 4,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 178017
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 16647
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 12391
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 10155
+    }
+   ]
+  },
+  "landing": {
+   "nome": "landing",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:48:53Z",
+   "linguagem": "HTML",
+   "cor": "#e34c26",
+   "commits": 6,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 198627
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 78841
+    }
+   ]
+  },
+  "linnea-site": {
+   "nome": "linnea-site",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:48:51Z",
+   "linguagem": "HTML",
+   "cor": "#e34c26",
+   "commits": 2,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 55215
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 54168
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 2155
+    }
+   ]
+  },
+  "m2-scale-landing-page": {
+   "nome": "m2-scale-landing-page",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:48:47Z",
+   "linguagem": "HTML",
+   "cor": "#e34c26",
+   "commits": 60,
+   "prs": 7,
+   "langs": [
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 337772
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 296001
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 10201
+    }
+   ]
+  },
+  "paola-bevilacqua": {
+   "nome": "paola-bevilacqua",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:48:39Z",
+   "linguagem": "HTML",
+   "cor": "#e34c26",
+   "commits": 11,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 22937
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 20980
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 6919
+    }
+   ]
+  },
+  "unibet-front": {
+   "nome": "unibet-front",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:48:37Z",
+   "linguagem": "CSS",
+   "cor": "#663399",
+   "commits": 3,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 15792
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 7161
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 1788
+    }
+   ]
+  },
+  "yolov11": {
+   "nome": "yolov11",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:48:34Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 2,
+   "prs": 0,
+   "langs": []
+  },
+  "Noahnaka/Hackathon": {
+   "nome": "Noahnaka/Hackathon",
+   "colab": true,
+   "dono": "Noahnaka",
+   "privado": false,
+   "pushedAt": "2025-08-20T01:20:24Z",
+   "linguagem": "JavaScript",
+   "cor": "#f1e05a",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 6196
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 3270
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 1712
+    }
+   ]
+  },
+  "apresentacao-bevilacqua": {
+   "nome": "apresentacao-bevilacqua",
+   "privado": true,
+   "pushedAt": "2026-05-05T18:21:41Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 0,
+   "prs": 0,
+   "langs": []
+  },
+  "crm-arquitetura": {
+   "nome": "crm-arquitetura",
+   "privado": true,
+   "pushedAt": "2026-02-24T18:59:02Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 0,
+   "prs": 0,
+   "langs": []
+  },
+  "Leitor-de-Texto-para-Deficientes-Visuais": {
+   "nome": "Leitor-de-Texto-para-Deficientes-Visuais",
+   "privado": true,
+   "pushedAt": "2025-08-25T03:30:13Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 0,
+   "prs": 0,
+   "langs": []
+  },
+  "hackathon": {
+   "nome": "hackathon",
+   "privado": true,
+   "pushedAt": "2025-08-18T01:53:23Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 0,
+   "prs": 0,
+   "langs": []
+  },
+  "yolov11_deteccao_de_objetos": {
+   "nome": "yolov11_deteccao_de_objetos",
+   "privado": true,
+   "pushedAt": "2024-11-20T21:22:08Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 0,
+   "prs": 0,
+   "langs": []
+  }
+ }
+}

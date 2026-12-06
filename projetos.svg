@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="550" viewBox="0 0 840 550" role="img" aria-label="Todos os projetos: Nurbie, noir-fraud-risk-intelligence, automacao-minuta-bevilacqua, jarvis, Leitor-de-Texto-para-Deficientes-Visuais-AS, ODS13-Weather-Tracker, apresentacao-final, dize-jeans, electric-sentinel-ui, landing, linnea-site, m2-scale-landing-page, paola-bevilacqua, unibet-front, yolov11, Noahnaka/Hackathon">
+  
+  <style>
+    .bg{fill:#000000;stroke:none}
+    .tile{fill:#000000;stroke:#141414}
+    .t{font:600 15px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#fafafa;letter-spacing:.2px}
+    .nm{font:600 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ededed}
+    .n{font:700 26px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ffffff}
+    .l{font:400 12px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#a3a3a3}
+    .s{font:400 11px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#6b6b6b}
+    .trilho{fill:#141414}
+    .ic{fill:none;stroke:#8a8a8a;stroke-width:1.4}
+    .fade{opacity:0;animation:in .7s ease forwards}
+    .sobe{opacity:0;animation:sobe .7s cubic-bezier(.2,.7,.3,1) forwards}
+    @keyframes in{to{opacity:1}}
+    @keyframes sobe{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion: reduce){ .fade,.sobe{animation:none;opacity:1} }
+  </style>
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#070707"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#737373"/>
+    </linearGradient>
+    <linearGradient id="corre" x1="0" x2=".5" y1="0" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#f5f5f5"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  
+  <rect class="bg" x=".5" y=".5" width="839" height="549" rx="14"/>
+  <rect x="24" y="22" width="4" height="16" rx="2" fill="url(#g)"/>
+  <text class="t" x="36" y="35">Todos os projetos</text>
+  <text class="s" x="816" y="35" text-anchor="end">do mais recente ao mais antigo · atualizado 06/12 às 13:36</text>
+  <g class="sobe" style="animation-delay:120ms">
+      <rect class="tile" x="24" y="56" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="75" r="5" fill="#4a4a4a"/>
+      
+      <text class="nm" x="54" y="79">Nurbie</text>
+      <text class="s" x="54" y="96">sem linguagem · público · mexido há 4 dias</text>
+      <text class="nm" x="401" y="79" text-anchor="end">1</text>
+      <text class="s" x="401" y="96" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:175ms">
+      <rect class="tile" x="425" y="56" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="75" r="5" fill="#666666"/>
+      
+      <text class="nm" x="455" y="79">noir-fraud-risk-intelligence</text>
+      <text class="s" x="455" y="96">Jupyter Notebook · público · mexido há 4 dias</text>
+      <text class="nm" x="802" y="79" text-anchor="end">18</text>
+      <text class="s" x="802" y="96" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:230ms">
+      <rect class="tile" x="24" y="116" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="135" r="5" fill="#4a4a4a"/>
+      
+      <text class="nm" x="54" y="139">automacao-minuta-bevilacqua</text>
+      <text class="s" x="54" y="156">TeX · público · mexido há 4 dias</text>
+      <text class="nm" x="401" y="139" text-anchor="end">7</text>
+      <text class="s" x="401" y="156" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:285ms">
+      <rect class="tile" x="425" y="116" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="135" r="5" fill="#363636"/>
+      
+      <text class="nm" x="455" y="139">jarvis</text>
+      <text class="s" x="455" y="156">Python · público · mexido há 4 dias</text>
+      <text class="nm" x="802" y="139" text-anchor="end">8</text>
+      <text class="s" x="802" y="156" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:340ms">
+      <rect class="tile" x="24" y="176" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="195" r="5" fill="#4a4a4a"/>
+      
+      <text class="nm" x="54" y="199">Leitor-de-Texto-para-Deficientes-Vi…</text>
+      <text class="s" x="54" y="216">sem linguagem · público · mexido há 4 dias</text>
+      <text class="nm" x="401" y="199" text-anchor="end">2</text>
+      <text class="s" x="401" y="216" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:395ms">
+      <rect class="tile" x="425" y="176" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="195" r="5" fill="#8a8a8a"/>
+      
+      <text class="nm" x="455" y="199">ODS13-Weather-Tracker</text>
+      <text class="s" x="455" y="216">JavaScript · público · mexido há 4 dias</text>
+      <text class="nm" x="802" y="199" text-anchor="end">30</text>
+      <text class="s" x="802" y="216" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:450ms">
+      <rect class="tile" x="24" y="236" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="255" r="5" fill="#b5b5b5"/>
+      
+      <text class="nm" x="54" y="259">apresentacao-final</text>
+      <text class="s" x="54" y="276">TypeScript · público · mexido há 4 dias</text>
+      <text class="nm" x="401" y="259" text-anchor="end">37</text>
+      <text class="s" x="401" y="276" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:505ms">
+      <rect class="tile" x="425" y="236" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="255" r="5" fill="#4a4a4a"/>
+      
+      <text class="nm" x="455" y="259">dize-jeans</text>
+      <text class="s" x="455" y="276">CSS · público · mexido há 4 dias</text>
+      <text class="nm" x="802" y="259" text-anchor="end">2</text>
+      <text class="s" x="802" y="276" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:560ms">
+      <rect class="tile" x="24" y="296" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="315" r="5" fill="#b5b5b5"/>
+      
+      <text class="nm" x="54" y="319">electric-sentinel-ui</text>
+      <text class="s" x="54" y="336">TypeScript · público · mexido há 4 dias</text>
+      <text class="nm" x="401" y="319" text-anchor="end">4</text>
+      <text class="s" x="401" y="336" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:615ms">
+      <rect class="tile" x="425" y="296" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="315" r="5" fill="#f5f5f5"/>
+      
+      <text class="nm" x="455" y="319">landing</text>
+      <text class="s" x="455" y="336">HTML · público · mexido há 4 dias</text>
+      <text class="nm" x="802" y="319" text-anchor="end">6</text>
+      <text class="s" x="802" y="336" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:670ms">
+      <rect class="tile" x="24" y="356" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="375" r="5" fill="#f5f5f5"/>
+      
+      <text class="nm" x="54" y="379">linnea-site</text>
+      <text class="s" x="54" y="396">HTML · público · mexido há 4 dias</text>
+      <text class="nm" x="401" y="379" text-anchor="end">2</text>
+      <text class="s" x="401" y="396" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:725ms">
+      <rect class="tile" x="425" y="356" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="375" r="5" fill="#f5f5f5"/>
+      
+      <text class="nm" x="455" y="379">m2-scale-landing-page</text>
+      <text class="s" x="455" y="396">HTML · público · mexido há 4 dias</text>
+      <text class="nm" x="802" y="379" text-anchor="end">60</text>
+      <text class="s" x="802" y="396" text-anchor="end">commits · 7 PRs</text>
+    </g><g class="sobe" style="animation-delay:780ms">
+      <rect class="tile" x="24" y="416" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="435" r="5" fill="#f5f5f5"/>
+      
+      <text class="nm" x="54" y="439">paola-bevilacqua</text>
+      <text class="s" x="54" y="456">HTML · público · mexido há 4 dias</text>
+      <text class="nm" x="401" y="439" text-anchor="end">11</text>
+      <text class="s" x="401" y="456" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:835ms">
+      <rect class="tile" x="425" y="416" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="435" r="5" fill="#4a4a4a"/>
+      
+      <text class="nm" x="455" y="439">unibet-front</text>
+      <text class="s" x="455" y="456">CSS · público · mexido há 4 dias</text>
+      <text class="nm" x="802" y="439" text-anchor="end">3</text>
+      <text class="s" x="802" y="456" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:890ms">
+      <rect class="tile" x="24" y="476" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="495" r="5" fill="#4a4a4a"/>
+      
+      <text class="nm" x="54" y="499">yolov11</text>
+      <text class="s" x="54" y="516">sem linguagem · público · mexido há 4 dias</text>
+      <text class="nm" x="401" y="499" text-anchor="end">2</text>
+      <text class="s" x="401" y="516" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:945ms">
+      <rect class="tile" x="425" y="476" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="495" r="5" fill="#8a8a8a"/>
+      
+      <text class="nm" x="455" y="499">Hackathon</text>
+      <text class="s" x="455" y="516">JavaScript · com Noahnaka · mexido há 1 ano</text>
+      <text class="nm" x="802" y="499" text-anchor="end">1</text>
+      <text class="s" x="802" y="516" text-anchor="end">commit seu</text>
+    </g>
+</svg>
