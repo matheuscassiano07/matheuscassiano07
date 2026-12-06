@@ -1,10 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
-  <img alt="MATHEUS escrito no gráfico de contribuições do GitHub" src="assets/graph-light.svg" width="100%">
-</picture>
-
 <p align="center">
-  <img src="assets/banner-avatar.svg" width="100%" alt="Matheus Cassiano acenando: Python, IA generativa e nuvem AWS" />
+  <img src="assets/banner-avatar-v3.svg" width="100%" alt="Matheus Cassiano acenando: Python, IA generativa e nuvem AWS" />
 </p>
 
 [LinkedIn](https://linkedin.com/in/matheus-cassiano-) &nbsp;·&nbsp; [E-mail](mailto:matheus7cassiano@gmail.com) &nbsp;·&nbsp; [Portfólio](https://portfolio-matheus-cassiano.vercel.app)
@@ -48,4 +43,11 @@ Sou desenvolvedor com base forte em **Python** e **automação de processos**. H
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Stack: Python, JavaScript, AWS, Terraform, Kubernetes, Docker, Linux, CI/CD"></picture>
 
-<sub>O gráfico do topo é desenhado, não conquistado: <a href="scripts/name-graph.mjs">veja como</a> (ideia do <a href="https://github.com/tanashic0dex">tanashic0dex</a>).</sub>
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
+  <img alt="MATHEUS escrito no gráfico de contribuições do GitHub" src="assets/graph-light.svg" width="100%">
+</picture>
+
+<sub>O gráfico acima é desenhado, não conquistado: <a href="scripts/name-graph.mjs">veja como</a> (ideia do <a href="https://github.com/tanashic0dex">tanashic0dex</a>).</sub>
