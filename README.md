@@ -4,17 +4,17 @@
 </picture>
 
 <p align="center">
-  <img src="assets/banner-avatar.svg" width="100%" alt="Matheus Cassiano acenando: Python, IA generativa e RAG, automações com n8n e AWS" />
+  <img src="assets/banner-avatar.svg" width="100%" alt="Matheus Cassiano acenando: Python, IA generativa e nuvem AWS" />
 </p>
 
 [LinkedIn](https://linkedin.com/in/matheus-cassiano-) &nbsp;·&nbsp; [E-mail](mailto:matheus7cassiano@gmail.com) &nbsp;·&nbsp; [Portfólio](https://portfolio-matheus-cassiano.vercel.app)
 
 ## Sobre mim
 
-Sou desenvolvedor com base forte em **Python** e **automação de processos**. Hoje trabalho com **IA generativa (LLMs e RAG)** e **nuvem (AWS)** para criar sistemas que resolvem problemas reais de negócio: de sites que vendem pelo WhatsApp a um CRM com assistente de IA.
+Sou desenvolvedor com base forte em **Python** e **automação de processos**. Hoje trabalho com **IA generativa (LLMs)** e **nuvem (AWS)** para criar sistemas que resolvem problemas reais de negócio: de sites que vendem pelo WhatsApp a um CRM com assistente de IA.
 
 - 🔭 **Construindo agora:** o [Nurbie](https://nurbie.com.br), CRM para obras e atendimento com IA
-- 🤖 **Foco:** aplicações com LLMs, RAG e automações com n8n
+- 🤖 **Foco:** aplicações com LLMs e infraestrutura em nuvem
 - 🌱 **Aprendendo:** arquitetura de infraestrutura em nuvem e deploy serverless
 - 🇧🇷 **Onde:** Brasil
 
@@ -22,9 +22,6 @@ Sou desenvolvedor com base forte em **Python** e **automação de processos**. H
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/matheuscassiano07/matheuscassiano07/cards/resumo.svg" width="100%" alt="Atividade no GitHub: commits, pull requests e repositórios somando todos os projetos" />
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/matheuscassiano07/matheuscassiano07/cards/linguagens.svg" width="100%" alt="Linguagens mais usadas em todos os repositórios" />
 </p>
 
 <sub>Os números somam todos os repositórios, inclusive os privados, e são recalculados por um GitHub Action a cada 10 minutos. O código dos projetos privados não fica visível, só o trabalho feito neles.</sub>
@@ -47,15 +44,8 @@ Sou desenvolvedor com base forte em **Python** e **automação de processos**. H
 | **[Minutas automáticas](https://github.com/matheuscassiano07/automacao-minuta-bevilacqua)** | Formulário que calcula os valores e gera o contrato em PDF a partir de um modelo LaTeX | Python · Flask · LaTeX · Docker |
 
 
-## Ferramentas
+## Stack
 
-**IA e dados**<br>
-Python · OpenAI · Claude · LangChain · scikit-learn · Pandas
-
-**Web**<br>
-TypeScript · JavaScript · Node.js · Next.js · Tailwind CSS
-
-**Nuvem e automação**<br>
-AWS · Docker · SQLite · n8n · Vercel · Git
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Stack: Python, JavaScript, AWS, Terraform, Kubernetes, Docker, Linux, CI/CD"></picture>
 
 <sub>O gráfico do topo é desenhado, não conquistado: <a href="scripts/name-graph.mjs">veja como</a> (ideia do <a href="https://github.com/tanashic0dex">tanashic0dex</a>).</sub>

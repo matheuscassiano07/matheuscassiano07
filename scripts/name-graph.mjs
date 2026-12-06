@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-* Adaptado de github.com/tanashic0dex (scripts/name-graph.mjs).
 /**
+ * Adaptado de github.com/tanashic0dex (scripts/name-graph.mjs).
  * Draws a GitHub-style contribution graph that resolves into a name.
  *   node scripts/name-graph.mjs
  * Outputs assets/graph-light.svg and assets/graph-dark.svg.
@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const WORD = "MATHEUS";
-const CAPTION = "python · ia generativa · automações · brasil";
+const CAPTION = "python · ia generativa · aws · brasil";
 
 // 5×7 pixel font — 7 rows, exactly the height of a contribution graph
 const FONT = {
