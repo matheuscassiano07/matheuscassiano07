@@ -26,9 +26,6 @@ Sou desenvolvedor com base forte em **Python** e **automação de processos**. H
 <p align="center">
   <img src="https://raw.githubusercontent.com/matheuscassiano07/matheuscassiano07/cards/linguagens.svg" width="100%" alt="Linguagens mais usadas em todos os repositórios" />
 </p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/matheuscassiano07/matheuscassiano07/cards/projetos.svg" width="100%" alt="Todos os projetos, com commits e pull requests de cada um" />
-</p>
 
 <sub>Os números somam todos os repositórios, inclusive os privados, e são recalculados por um GitHub Action a cada 10 minutos. O código dos projetos privados não fica visível, só o trabalho feito neles.</sub>
 
@@ -49,7 +46,6 @@ Sou desenvolvedor com base forte em **Python** e **automação de processos**. H
 | **[Propostas Bevilacqua](https://github.com/matheuscassiano07/apresentacao-final)** <br><sub>[ver no ar](https://bevilacqua.vercel.app)</sub> | Sistema de propostas para um escritório de arquitetura: link para o cliente, exportação em PDF e minutas de contrato | Next.js · React · TypeScript |
 | **[Minutas automáticas](https://github.com/matheuscassiano07/automacao-minuta-bevilacqua)** | Formulário que calcula os valores e gera o contrato em PDF a partir de um modelo LaTeX | Python · Flask · LaTeX · Docker |
 
-<sub>Outros: [Leitor de Texto](https://github.com/matheuscassiano07/Leitor-de-Texto-para-Deficientes-Visuais-AS) e [YOLOv11](https://github.com/matheuscassiano07/yolov11) (em início)</sub>
 
 ## Ferramentas
 
