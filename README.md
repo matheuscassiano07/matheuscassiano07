@@ -3,7 +3,9 @@
   <img alt="MATHEUS escrito no gráfico de contribuições do GitHub" src="assets/graph-light.svg" width="100%">
 </picture>
 
-### Oi, eu sou o Matheus.
+<p align="center">
+  <img src="assets/banner-avatar.svg" width="100%" alt="Matheus Cassiano acenando: Python, IA generativa e RAG, automações com n8n e AWS" />
+</p>
 
 [LinkedIn](https://linkedin.com/in/matheus-cassiano-) &nbsp;·&nbsp; [E-mail](mailto:matheus7cassiano@gmail.com) &nbsp;·&nbsp; [Portfólio](https://portfolio-matheus-cassiano.vercel.app)
 

@@ -13,10 +13,10 @@ const USUARIO = process.env.USUARIO || "matheuscassiano07";
 const SAIDA = process.env.SAIDA || "saida";
 // O repositório da Nurbie se chamava software-completo. O nome antigo continua
 // valendo para dados salvos antes da troca.
-const RENOMEADOS = { "software-completo": "nurbie" };
+const RENOMEADOS = {};
 const novoNome = (nome) => RENOMEADOS[nome] || nome;
-const NURBIE_REPO = novoNome((process.env.NURBIE_REPO || "matheuscassiano07/nurbie").split("/")[1]);
-const NOMES = { nurbie: "Nurbie" };
+const NURBIE_REPO = novoNome((process.env.NURBIE_REPO || "matheuscassiano07/software-completo").split("/")[1]);
+const NOMES = { "software-completo": "Nurbie", nurbie: "Nurbie (vitrine)" };
 const TOKEN_PADRAO = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
 const TOKEN_PESSOAL = process.env.PERFIL_TOKEN || process.env.NURBIE_TOKEN;
 if (!TOKEN_PADRAO && !TOKEN_PESSOAL) {
