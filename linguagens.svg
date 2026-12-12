@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="130" viewBox="0 0 840 130" role="img" aria-label="Linguagens mais usadas: Python 58.5%, TypeScript 31.9%, JavaScript 3.8%, CSS 2.8%, HTML 2.2%, Jupyter Notebook 0.5%">
+  
+  <style>
+    .bg{fill:none;stroke:none}
+    .tile{fill:none;stroke:#d1d9e0}
+    .t{font:600 15px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328;letter-spacing:.2px}
+    .nm{font:600 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+    .n{font:700 26px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+    .l{font:400 12px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+    .s{font:400 11px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#818b98}
+    .trilho{fill:#eff2f5}
+    .ic{fill:none;stroke:#818b98;stroke-width:1.4}
+    @media (prefers-color-scheme: dark){
+      .tile{stroke:#3d444d} .t,.nm,.n{fill:#f0f6fc} .l{fill:#9198a1} .s{fill:#656c76}
+      .trilho{fill:#151b23} .ic{stroke:#656c76}
+    }
+    .fade{opacity:0;animation:in .7s ease forwards}
+    .sobe{opacity:0;animation:sobe .7s cubic-bezier(.2,.7,.3,1) forwards}
+    @keyframes in{to{opacity:1}}
+    @keyframes sobe{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion: reduce){ .fade,.sobe{animation:none;opacity:1} }
+  </style>
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#2da44e"/><stop offset="1" stop-color="#818b98"/>
+    </linearGradient>
+    <linearGradient id="corre" x1="0" x2=".5" y1="0" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#aceebb"/><stop offset="1" stop-color="#2da44e"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <clipPath id="c"><rect x="24" y="52" width="792" height="10" rx="5">
+    <animate attributeName="width" from="0" to="792" dur="1.2s" begin=".2s" calcMode="spline" keySplines=".2 .7 .3 1" keyTimes="0;1" fill="freeze"/>
+  </rect></clipPath>
+  
+  <rect class="bg" x=".5" y=".5" width="839" height="129" rx="14"/>
+  <rect x="24" y="22" width="4" height="16" rx="2" fill="url(#g)"/>
+  <text class="t" x="36" y="35">Linguagens mais usadas</text>
+  <text class="s" x="816" y="35" text-anchor="end">todos os repositórios, inclusive os privados</text>
+  <rect class="trilho" x="24" y="52" width="792" height="10" rx="5"/>
+  <g clip-path="url(#c)"><rect x="24.0" y="52" width="463.7" height="10" fill="#116329"/><rect x="487.7" y="52" width="252.9" height="10" fill="#2da44e"/><rect x="740.6" y="52" width="30.1" height="10" fill="#4ac26b"/><rect x="770.7" y="52" width="22.0" height="10" fill="#7ad48f"/><rect x="792.6" y="52" width="17.6" height="10" fill="#aceebb"/><rect x="810.2" y="52" width="3.8" height="10" fill="#818b98"/></g>
+  <g class="fade" style="animation-delay:900ms"><circle cx="29" cy="84" r="5" fill="#116329"/>
+        <text class="l" x="40" y="88"><tspan class="nm" style="font-size:12px">Python</tspan>  58,5%</text></g><g class="fade" style="animation-delay:990ms"><circle cx="293" cy="84" r="5" fill="#2da44e"/>
+        <text class="l" x="304" y="88"><tspan class="nm" style="font-size:12px">TypeScript</tspan>  31,9%</text></g><g class="fade" style="animation-delay:1080ms"><circle cx="557" cy="84" r="5" fill="#4ac26b"/>
+        <text class="l" x="568" y="88"><tspan class="nm" style="font-size:12px">JavaScript</tspan>  3,8%</text></g><g class="fade" style="animation-delay:1170ms"><circle cx="29" cy="106" r="5" fill="#7ad48f"/>
+        <text class="l" x="40" y="110"><tspan class="nm" style="font-size:12px">CSS</tspan>  2,8%</text></g><g class="fade" style="animation-delay:1260ms"><circle cx="293" cy="106" r="5" fill="#aceebb"/>
+        <text class="l" x="304" y="110"><tspan class="nm" style="font-size:12px">HTML</tspan>  2,2%</text></g><g class="fade" style="animation-delay:1350ms"><circle cx="557" cy="106" r="5" fill="#818b98"/>
+        <text class="l" x="568" y="110"><tspan class="nm" style="font-size:12px">Jupyter Notebook</tspan>  0,5%</text></g>
+</svg>

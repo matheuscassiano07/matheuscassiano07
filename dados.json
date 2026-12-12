@@ -1,0 +1,1412 @@
+{
+ "atualizadoEm": "2026-12-12T17:58:32.951Z",
+ "repos": {
+  "matheuscassiano07": {
+   "nome": "matheuscassiano07",
+   "privado": false,
+   "pushedAt": "2026-12-12T17:49:00Z",
+   "linguagem": "JavaScript",
+   "cor": "#f1e05a",
+   "commits": 41,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 30919
+    }
+   ]
+  },
+  "nurbie": {
+   "nome": "nurbie",
+   "privado": false,
+   "pushedAt": "2026-12-01T18:27:52Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 1,
+   "prs": 0,
+   "langs": []
+  },
+  "noir-fraud-risk-intelligence": {
+   "nome": "noir-fraud-risk-intelligence",
+   "privado": false,
+   "pushedAt": "2026-12-01T18:19:08Z",
+   "linguagem": "Jupyter Notebook",
+   "cor": "#DA5B0B",
+   "commits": 18,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Jupyter Notebook",
+     "cor": "#DA5B0B",
+     "size": 2309564
+    }
+   ]
+  },
+  "jarvis": {
+   "nome": "jarvis",
+   "privado": false,
+   "pushedAt": "2026-12-01T18:19:02Z",
+   "linguagem": "Python",
+   "cor": "#3572A5",
+   "commits": 8,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Python",
+     "cor": "#3572A5",
+     "size": 20739
+    }
+   ]
+  },
+  "ODS13-Weather-Tracker": {
+   "nome": "ODS13-Weather-Tracker",
+   "privado": false,
+   "pushedAt": "2026-12-01T17:49:10Z",
+   "linguagem": "JavaScript",
+   "cor": "#f1e05a",
+   "commits": 30,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 18611
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 10132
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 6908
+    }
+   ]
+  },
+  "Noahnaka/Hackathon": {
+   "nome": "Noahnaka/Hackathon",
+   "colab": true,
+   "dono": "Noahnaka",
+   "privado": false,
+   "pushedAt": "2025-08-20T01:20:24Z",
+   "linguagem": "JavaScript",
+   "cor": "#f1e05a",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 6196
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 3270
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 1712
+    }
+   ]
+  },
+  "automacao-minuta-bevilacqua": {
+   "nome": "automacao-minuta-bevilacqua",
+   "privado": true,
+   "pushedAt": "2026-12-01T18:19:05Z",
+   "linguagem": "TeX",
+   "cor": "#3D6117",
+   "commits": 7,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TeX",
+     "cor": "#3D6117",
+     "size": 18442
+    },
+    {
+     "nome": "Python",
+     "cor": "#3572A5",
+     "size": 11152
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 7872
+    },
+    {
+     "nome": "Dockerfile",
+     "cor": "#384d54",
+     "size": 971
+    }
+   ]
+  },
+  "Leitor-de-Texto-para-Deficientes-Visuais-AS": {
+   "nome": "Leitor-de-Texto-para-Deficientes-Visuais-AS",
+   "privado": true,
+   "pushedAt": "2026-12-01T17:49:13Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 2,
+   "prs": 0,
+   "langs": []
+  },
+  "apresentacao-final": {
+   "nome": "apresentacao-final",
+   "privado": true,
+   "pushedAt": "2026-12-01T17:49:07Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 37,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 399016
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 76761
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 29073
+    },
+    {
+     "nome": "TeX",
+     "cor": "#3D6117",
+     "size": 18442
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 594
+    }
+   ]
+  },
+  "dize-jeans": {
+   "nome": "dize-jeans",
+   "privado": true,
+   "pushedAt": "2026-12-01T17:49:01Z",
+   "linguagem": "CSS",
+   "cor": "#663399",
+   "commits": 2,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 59764
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 52981
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 50238
+    }
+   ]
+  },
+  "electric-sentinel-ui": {
+   "nome": "electric-sentinel-ui",
+   "privado": true,
+   "pushedAt": "2026-12-01T17:48:58Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 4,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 178017
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 16647
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 12391
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 10155
+    }
+   ]
+  },
+  "landing": {
+   "nome": "landing",
+   "privado": true,
+   "pushedAt": "2026-12-01T17:48:53Z",
+   "linguagem": "HTML",
+   "cor": "#e34c26",
+   "commits": 6,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 198627
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 78841
+    }
+   ]
+  },
+  "linnea-site": {
+   "nome": "linnea-site",
+   "privado": true,
+   "pushedAt": "2026-12-01T17:48:51Z",
+   "linguagem": "HTML",
+   "cor": "#e34c26",
+   "commits": 2,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 55215
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 54168
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 2155
+    }
+   ]
+  },
+  "m2-scale-landing-page": {
+   "nome": "m2-scale-landing-page",
+   "privado": true,
+   "pushedAt": "2026-12-01T17:48:47Z",
+   "linguagem": "HTML",
+   "cor": "#e34c26",
+   "commits": 60,
+   "prs": 7,
+   "langs": [
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 337772
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 296001
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 10201
+    }
+   ]
+  },
+  "paola-bevilacqua": {
+   "nome": "paola-bevilacqua",
+   "privado": true,
+   "pushedAt": "2026-12-01T17:48:39Z",
+   "linguagem": "HTML",
+   "cor": "#e34c26",
+   "commits": 11,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 22937
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 20980
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 6919
+    }
+   ]
+  },
+  "unibet-front": {
+   "nome": "unibet-front",
+   "privado": true,
+   "pushedAt": "2026-12-01T17:48:37Z",
+   "linguagem": "CSS",
+   "cor": "#663399",
+   "commits": 3,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 15792
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 7161
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 1788
+    }
+   ]
+  },
+  "yolov11": {
+   "nome": "yolov11",
+   "privado": true,
+   "pushedAt": "2026-12-01T17:48:34Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 2,
+   "prs": 0,
+   "langs": []
+  },
+  "software-completo": {
+   "nome": "software-completo",
+   "privado": true,
+   "pushedAt": "2026-12-06T17:27:42Z",
+   "linguagem": "Python",
+   "cor": "#3572A5",
+   "commits": 3654,
+   "prs": 1145,
+   "langs": [
+    {
+     "nome": "Python",
+     "cor": "#3572A5",
+     "size": 26825918
+    },
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 9962461
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 737886
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 470512
+    },
+    {
+     "nome": "PowerShell",
+     "cor": "#012456",
+     "size": 213304
+    },
+    {
+     "nome": "Shell",
+     "cor": "#89e051",
+     "size": 181308
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 24808
+    },
+    {
+     "nome": "Rust",
+     "cor": "#dea584",
+     "size": 20831
+    },
+    {
+     "nome": "Dockerfile",
+     "cor": "#384d54",
+     "size": 8513
+    },
+    {
+     "nome": "NSIS",
+     "cor": "#8b949e",
+     "size": 6475
+    }
+   ]
+  },
+  "john-2.0": {
+   "nome": "john-2.0",
+   "privado": true,
+   "pushedAt": "2026-12-04T20:08:11Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 0,
+   "prs": 0,
+   "langs": []
+  },
+  "linnea": {
+   "nome": "linnea",
+   "privado": true,
+   "pushedAt": "2026-12-02T09:12:31Z",
+   "linguagem": "JavaScript",
+   "cor": "#f1e05a",
+   "commits": 32,
+   "prs": 10,
+   "langs": [
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 732697
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 151613
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 76932
+    },
+    {
+     "nome": "Shell",
+     "cor": "#89e051",
+     "size": 12531
+    },
+    {
+     "nome": "Python",
+     "cor": "#3572A5",
+     "size": 4517
+    },
+    {
+     "nome": "Dockerfile",
+     "cor": "#384d54",
+     "size": 1666
+    }
+   ]
+  },
+  "true-frame-display": {
+   "nome": "true-frame-display",
+   "privado": true,
+   "pushedAt": "2026-11-27T15:18:01Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 494,
+   "prs": 83,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 1420885
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 63514
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 3173
+    }
+   ]
+  },
+  "limmo": {
+   "nome": "limmo",
+   "privado": true,
+   "pushedAt": "2026-10-05T22:58:10Z",
+   "linguagem": "Python",
+   "cor": "#3572A5",
+   "commits": 10,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Python",
+     "cor": "#3572A5",
+     "size": 352446
+    },
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 325898
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 47027
+    },
+    {
+     "nome": "Shell",
+     "cor": "#89e051",
+     "size": 17989
+    }
+   ]
+  },
+  "bevilacqua-mapa": {
+   "nome": "bevilacqua-mapa",
+   "privado": true,
+   "pushedAt": "2026-08-26T14:59:36Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 22,
+   "prs": 1,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 265696
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 10118
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 2949
+    }
+   ]
+  },
+  "cantevo-agent-harness": {
+   "nome": "cantevo-agent-harness",
+   "privado": true,
+   "pushedAt": "2026-07-29T23:59:49Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 0,
+   "prs": 0,
+   "langs": []
+  },
+  "alfred": {
+   "nome": "alfred",
+   "privado": true,
+   "pushedAt": "2026-07-14T03:54:48Z",
+   "linguagem": "Python",
+   "cor": "#3572A5",
+   "commits": 59,
+   "prs": 39,
+   "langs": [
+    {
+     "nome": "Python",
+     "cor": "#3572A5",
+     "size": 755253
+    },
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 12468
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 4351
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 1092
+    },
+    {
+     "nome": "Shell",
+     "cor": "#89e051",
+     "size": 415
+    },
+    {
+     "nome": "Makefile",
+     "cor": "#427819",
+     "size": 299
+    },
+    {
+     "nome": "PowerShell",
+     "cor": "#012456",
+     "size": 140
+    }
+   ]
+  },
+  "bevilacqua-arquitetura": {
+   "nome": "bevilacqua-arquitetura",
+   "privado": true,
+   "pushedAt": "2026-06-25T18:00:12Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 32,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 382661
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 90944
+    },
+    {
+     "nome": "TeX",
+     "cor": "#3D6117",
+     "size": 36884
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 28328
+    },
+    {
+     "nome": "Python",
+     "cor": "#3572A5",
+     "size": 15692
+    },
+    {
+     "nome": "Dockerfile",
+     "cor": "#384d54",
+     "size": 971
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 594
+    }
+   ]
+  },
+  "prosp": {
+   "nome": "prosp",
+   "privado": true,
+   "pushedAt": "2026-06-02T21:26:23Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 16,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 303140
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 2571
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 917
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 775
+    }
+   ]
+  },
+  "prospeccao": {
+   "nome": "prospeccao",
+   "privado": true,
+   "pushedAt": "2026-06-02T01:45:55Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 0,
+   "prs": 0,
+   "langs": []
+  },
+  "interiores": {
+   "nome": "interiores",
+   "privado": true,
+   "pushedAt": "2026-05-19T20:26:38Z",
+   "linguagem": "HTML",
+   "cor": "#e34c26",
+   "commits": 5,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 43723
+    }
+   ]
+  },
+  "bevilacqua": {
+   "nome": "bevilacqua",
+   "privado": true,
+   "pushedAt": "2026-04-15T13:29:05Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 6,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 216662
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 8809
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 325
+    }
+   ]
+  },
+  "saas": {
+   "nome": "saas",
+   "privado": true,
+   "pushedAt": "2026-04-01T12:43:13Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 0,
+   "prs": 0,
+   "langs": []
+  },
+  "ark-flow-sync": {
+   "nome": "ark-flow-sync",
+   "privado": true,
+   "pushedAt": "2026-03-27T14:23:54Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 9,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 224848
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 3758
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 1030
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 846
+    }
+   ]
+  },
+  "bug-hunter-bot": {
+   "nome": "bug-hunter-bot",
+   "privado": true,
+   "pushedAt": "2026-02-03T20:43:19Z",
+   "linguagem": "Python",
+   "cor": "#3572A5",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Python",
+     "cor": "#3572A5",
+     "size": 20925
+    }
+   ]
+  },
+  "noir-consulta-dados": {
+   "nome": "noir-consulta-dados",
+   "privado": true,
+   "pushedAt": "2026-01-30T15:57:09Z",
+   "linguagem": "Python",
+   "cor": "#3572A5",
+   "commits": 3,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Python",
+     "cor": "#3572A5",
+     "size": 2120
+    }
+   ]
+  },
+  "arc-reactor-interface": {
+   "nome": "arc-reactor-interface",
+   "privado": true,
+   "pushedAt": "2026-01-21T13:18:39Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 4,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 171338
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 4232
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 1030
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 846
+    }
+   ]
+  },
+  "portfolio": {
+   "nome": "portfolio",
+   "privado": true,
+   "pushedAt": "2025-12-30T00:50:56Z",
+   "linguagem": "CSS",
+   "cor": "#663399",
+   "commits": 6,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 16819
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 11485
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 8608
+    }
+   ]
+  },
+  "ia": {
+   "nome": "ia",
+   "privado": true,
+   "pushedAt": "2025-11-10T22:29:32Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 15554
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 8788
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 371
+    }
+   ]
+  },
+  "1-TaskFlow": {
+   "nome": "1-TaskFlow",
+   "privado": true,
+   "pushedAt": "2025-10-18T03:28:09Z",
+   "linguagem": "Kotlin",
+   "cor": "#A97BFF",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Kotlin",
+     "cor": "#A97BFF",
+     "size": 11958
+    }
+   ]
+  },
+  "2-ChatUI": {
+   "nome": "2-ChatUI",
+   "privado": true,
+   "pushedAt": "2025-10-18T03:16:47Z",
+   "linguagem": "Kotlin",
+   "cor": "#A97BFF",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Kotlin",
+     "cor": "#A97BFF",
+     "size": 10076
+    }
+   ]
+  },
+  "3-FoodieApp": {
+   "nome": "3-FoodieApp",
+   "privado": true,
+   "pushedAt": "2025-10-18T03:10:28Z",
+   "linguagem": "Kotlin",
+   "cor": "#A97BFF",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Kotlin",
+     "cor": "#A97BFF",
+     "size": 13065
+    }
+   ]
+  },
+  "5-Podcastify": {
+   "nome": "5-Podcastify",
+   "privado": true,
+   "pushedAt": "2025-10-18T03:02:33Z",
+   "linguagem": "Kotlin",
+   "cor": "#A97BFF",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Kotlin",
+     "cor": "#A97BFF",
+     "size": 9162
+    }
+   ]
+  },
+  "4-MindTrack": {
+   "nome": "4-MindTrack",
+   "privado": true,
+   "pushedAt": "2025-10-18T03:00:15Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 0,
+   "prs": 0,
+   "langs": []
+  },
+  "6-FinTrack": {
+   "nome": "6-FinTrack",
+   "privado": true,
+   "pushedAt": "2025-10-18T02:18:51Z",
+   "linguagem": "Kotlin",
+   "cor": "#A97BFF",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Kotlin",
+     "cor": "#A97BFF",
+     "size": 12002
+    }
+   ]
+  },
+  "7-homeconnect": {
+   "nome": "7-homeconnect",
+   "privado": true,
+   "pushedAt": "2025-10-18T02:10:11Z",
+   "linguagem": "Kotlin",
+   "cor": "#A97BFF",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Kotlin",
+     "cor": "#A97BFF",
+     "size": 8735
+    }
+   ]
+  },
+  "8-LearnIt": {
+   "nome": "8-LearnIt",
+   "privado": true,
+   "pushedAt": "2025-10-18T02:05:30Z",
+   "linguagem": "Kotlin",
+   "cor": "#A97BFF",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Kotlin",
+     "cor": "#A97BFF",
+     "size": 8093
+    }
+   ]
+  },
+  "10-artgallerycatalogo": {
+   "nome": "10-artgallerycatalogo",
+   "privado": true,
+   "pushedAt": "2025-10-18T02:00:57Z",
+   "linguagem": "Kotlin",
+   "cor": "#A97BFF",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Kotlin",
+     "cor": "#A97BFF",
+     "size": 9947
+    }
+   ]
+  },
+  "9.-FitPlanner": {
+   "nome": "9.-FitPlanner",
+   "privado": true,
+   "pushedAt": "2025-10-18T01:48:33Z",
+   "linguagem": "Kotlin",
+   "cor": "#A97BFF",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "Kotlin",
+     "cor": "#A97BFF",
+     "size": 9325
+    }
+   ]
+  },
+  "projectx": {
+   "nome": "projectx",
+   "privado": true,
+   "pushedAt": "2025-10-08T00:51:44Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 2,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 19488
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 8771
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 372
+    }
+   ]
+  },
+  "apex-franchise-command": {
+   "nome": "apex-franchise-command",
+   "privado": true,
+   "pushedAt": "2025-09-17T18:34:32Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 3,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 178981
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 2725
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 1262
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 846
+    }
+   ]
+  },
+  "meu-pequeno-devocional": {
+   "nome": "meu-pequeno-devocional",
+   "privado": true,
+   "pushedAt": "2025-09-15T19:05:48Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 3,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 26498
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 9227
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 371
+    }
+   ]
+  },
+  "ex-volta-agora": {
+   "nome": "ex-volta-agora",
+   "privado": true,
+   "pushedAt": "2025-08-26T17:03:43Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 3,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 190856
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 3803
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 1640
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 869
+    }
+   ]
+  },
+  "electric-sentinel": {
+   "nome": "electric-sentinel",
+   "privado": true,
+   "pushedAt": "2025-08-14T00:43:57Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 4,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 185085
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 4442
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 1262
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 869
+    }
+   ]
+  },
+  "autoconvert-agencia": {
+   "nome": "autoconvert-agencia",
+   "privado": true,
+   "pushedAt": "2025-05-29T03:09:14Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 27,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 247117
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 30355
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 9112
+    }
+   ]
+  },
+  "echo-that-form": {
+   "nome": "echo-that-form",
+   "privado": true,
+   "pushedAt": "2025-05-07T18:51:13Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 2,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 167015
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 2840
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 1055
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 869
+    }
+   ]
+  },
+  "autoconvert": {
+   "nome": "autoconvert",
+   "privado": true,
+   "pushedAt": "2025-05-05T02:08:21Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 5,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 199623
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 4550
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 2524
+    }
+   ]
+  },
+  "agencia-autoconvert": {
+   "nome": "agencia-autoconvert",
+   "privado": true,
+   "pushedAt": "2025-05-05T02:03:56Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 1,
+   "prs": 0,
+   "langs": []
+  },
+  "cage-fury-landing-page": {
+   "nome": "cage-fury-landing-page",
+   "privado": true,
+   "pushedAt": "2025-05-02T19:15:52Z",
+   "linguagem": "TypeScript",
+   "cor": "#3178c6",
+   "commits": 3,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "TypeScript",
+     "cor": "#3178c6",
+     "size": 183240
+    },
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 17466
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 12230
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 2833
+    }
+   ]
+  },
+  "landing-page": {
+   "nome": "landing-page",
+   "privado": true,
+   "pushedAt": "2025-04-25T18:18:51Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 0,
+   "prs": 0,
+   "langs": []
+  },
+  "felizaniversario": {
+   "nome": "felizaniversario",
+   "privado": true,
+   "pushedAt": "2025-04-24T02:21:43Z",
+   "linguagem": "CSS",
+   "cor": "#663399",
+   "commits": 1,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 2556
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 1590
+    },
+    {
+     "nome": "JavaScript",
+     "cor": "#f1e05a",
+     "size": 891
+    }
+   ]
+  },
+  "felizniv": {
+   "nome": "felizniv",
+   "privado": true,
+   "pushedAt": "2025-04-24T02:09:45Z",
+   "linguagem": null,
+   "cor": "#8b949e",
+   "commits": 1,
+   "prs": 0,
+   "langs": []
+  },
+  "portfolio-matheus-cassiano": {
+   "nome": "portfolio-matheus-cassiano",
+   "privado": true,
+   "pushedAt": "2025-04-03T20:14:24Z",
+   "linguagem": "CSS",
+   "cor": "#663399",
+   "commits": 29,
+   "prs": 0,
+   "langs": [
+    {
+     "nome": "CSS",
+     "cor": "#663399",
+     "size": 9297
+    },
+    {
+     "nome": "HTML",
+     "cor": "#e34c26",
+     "size": 8250
+    }
+   ]
+  }
+ }
+}

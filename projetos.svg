@@ -1,0 +1,473 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1690" viewBox="0 0 840 1690" role="img" aria-label="Todos os projetos: Nurbie, linnea, Nurbie (vitrine), noir-fraud-risk-intelligence, automacao-minuta-bevilacqua, jarvis, Leitor-de-Texto-para-Deficientes-Visuais-AS, ODS13-Weather-Tracker, apresentacao-final, dize-jeans, electric-sentinel-ui, landing, linnea-site, m2-scale-landing-page, paola-bevilacqua, unibet-front, yolov11, true-frame-display, limmo, bevilacqua-mapa, alfred, bevilacqua-arquitetura, prosp, interiores, bevilacqua, ark-flow-sync, bug-hunter-bot, noir-consulta-dados, arc-reactor-interface, portfolio, ia, 1-TaskFlow, 2-ChatUI, 3-FoodieApp, 5-Podcastify, 6-FinTrack, 7-homeconnect, 8-LearnIt, 10-artgallerycatalogo, 9.-FitPlanner, projectx, apex-franchise-command, meu-pequeno-devocional, ex-volta-agora, Noahnaka/Hackathon, electric-sentinel, autoconvert-agencia, echo-that-form, autoconvert, agencia-autoconvert, cage-fury-landing-page, felizaniversario, felizniv, portfolio-matheus-cassiano">
+  
+  <style>
+    .bg{fill:none;stroke:none}
+    .tile{fill:none;stroke:#d1d9e0}
+    .t{font:600 15px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328;letter-spacing:.2px}
+    .nm{font:600 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+    .n{font:700 26px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+    .l{font:400 12px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+    .s{font:400 11px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#818b98}
+    .trilho{fill:#eff2f5}
+    .ic{fill:none;stroke:#818b98;stroke-width:1.4}
+    @media (prefers-color-scheme: dark){
+      .tile{stroke:#3d444d} .t,.nm,.n{fill:#f0f6fc} .l{fill:#9198a1} .s{fill:#656c76}
+      .trilho{fill:#151b23} .ic{stroke:#656c76}
+    }
+    .fade{opacity:0;animation:in .7s ease forwards}
+    .sobe{opacity:0;animation:sobe .7s cubic-bezier(.2,.7,.3,1) forwards}
+    @keyframes in{to{opacity:1}}
+    @keyframes sobe{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion: reduce){ .fade,.sobe{animation:none;opacity:1} }
+  </style>
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#2da44e"/><stop offset="1" stop-color="#818b98"/>
+    </linearGradient>
+    <linearGradient id="corre" x1="0" x2=".5" y1="0" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#aceebb"/><stop offset="1" stop-color="#2da44e"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  
+  <rect class="bg" x=".5" y=".5" width="839" height="1689" rx="14"/>
+  <rect x="24" y="22" width="4" height="16" rx="2" fill="url(#g)"/>
+  <text class="t" x="36" y="35">Todos os projetos</text>
+  <text class="s" x="816" y="35" text-anchor="end">do mais recente ao mais antigo · atualizado 12/12 às 14:58</text>
+  <g class="sobe" style="animation-delay:120ms">
+      <rect class="tile" x="24" y="56" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="75" r="5" fill="#116329"/>
+      <g transform="translate(52 65)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="79">Nurbie</text>
+      <text class="s" x="54" y="96">Python · código privado · mexido há 6 dias</text>
+      <text class="nm" x="401" y="79" text-anchor="end">3.654</text>
+      <text class="s" x="401" y="96" text-anchor="end">commits · 1.145 PRs</text>
+    </g><g class="sobe" style="animation-delay:175ms">
+      <rect class="tile" x="425" y="56" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="75" r="5" fill="#4ac26b"/>
+      <g transform="translate(453 65)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="79">linnea</text>
+      <text class="s" x="455" y="96">JavaScript · código privado · mexido há 10 dias</text>
+      <text class="nm" x="802" y="79" text-anchor="end">32</text>
+      <text class="s" x="802" y="96" text-anchor="end">commits · 10 PRs</text>
+    </g><g class="sobe" style="animation-delay:230ms">
+      <rect class="tile" x="24" y="116" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="135" r="5" fill="#4a4a4a"/>
+      
+      <text class="nm" x="54" y="139">Nurbie (vitrine)</text>
+      <text class="s" x="54" y="156">sem linguagem · público · mexido há 10 dias</text>
+      <text class="nm" x="401" y="139" text-anchor="end">1</text>
+      <text class="s" x="401" y="156" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:285ms">
+      <rect class="tile" x="425" y="116" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="135" r="5" fill="#818b98"/>
+      
+      <text class="nm" x="455" y="139">noir-fraud-risk-intelligence</text>
+      <text class="s" x="455" y="156">Jupyter Notebook · público · mexido há 10 dias</text>
+      <text class="nm" x="802" y="139" text-anchor="end">18</text>
+      <text class="s" x="802" y="156" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:340ms">
+      <rect class="tile" x="24" y="176" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="195" r="5" fill="#4a4a4a"/>
+      <g transform="translate(52 185)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="199">automacao-minuta-bevilacqua</text>
+      <text class="s" x="54" y="216">TeX · código privado · mexido há 10 dias</text>
+      <text class="nm" x="401" y="199" text-anchor="end">7</text>
+      <text class="s" x="401" y="216" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:395ms">
+      <rect class="tile" x="425" y="176" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="195" r="5" fill="#116329"/>
+      
+      <text class="nm" x="455" y="199">jarvis</text>
+      <text class="s" x="455" y="216">Python · público · mexido há 10 dias</text>
+      <text class="nm" x="802" y="199" text-anchor="end">8</text>
+      <text class="s" x="802" y="216" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:450ms">
+      <rect class="tile" x="24" y="236" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="255" r="5" fill="#4a4a4a"/>
+      <g transform="translate(52 245)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="259">Leitor-de-Texto-para-Deficientes-…</text>
+      <text class="s" x="54" y="276">sem linguagem · código privado · mexido há 11 dias</text>
+      <text class="nm" x="401" y="259" text-anchor="end">2</text>
+      <text class="s" x="401" y="276" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:505ms">
+      <rect class="tile" x="425" y="236" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="255" r="5" fill="#4ac26b"/>
+      
+      <text class="nm" x="455" y="259">ODS13-Weather-Tracker</text>
+      <text class="s" x="455" y="276">JavaScript · público · mexido há 11 dias</text>
+      <text class="nm" x="802" y="259" text-anchor="end">30</text>
+      <text class="s" x="802" y="276" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:560ms">
+      <rect class="tile" x="24" y="296" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="315" r="5" fill="#2da44e"/>
+      <g transform="translate(52 305)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="319">apresentacao-final</text>
+      <text class="s" x="54" y="336">TypeScript · código privado · mexido há 11 dias</text>
+      <text class="nm" x="401" y="319" text-anchor="end">37</text>
+      <text class="s" x="401" y="336" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:615ms">
+      <rect class="tile" x="425" y="296" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="315" r="5" fill="#7ad48f"/>
+      <g transform="translate(453 305)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="319">dize-jeans</text>
+      <text class="s" x="455" y="336">CSS · código privado · mexido há 11 dias</text>
+      <text class="nm" x="802" y="319" text-anchor="end">2</text>
+      <text class="s" x="802" y="336" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:670ms">
+      <rect class="tile" x="24" y="356" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="375" r="5" fill="#2da44e"/>
+      <g transform="translate(52 365)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="379">electric-sentinel-ui</text>
+      <text class="s" x="54" y="396">TypeScript · código privado · mexido há 11 dias</text>
+      <text class="nm" x="401" y="379" text-anchor="end">4</text>
+      <text class="s" x="401" y="396" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:725ms">
+      <rect class="tile" x="425" y="356" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="375" r="5" fill="#aceebb"/>
+      <g transform="translate(453 365)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="379">landing</text>
+      <text class="s" x="455" y="396">HTML · código privado · mexido há 11 dias</text>
+      <text class="nm" x="802" y="379" text-anchor="end">6</text>
+      <text class="s" x="802" y="396" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:780ms">
+      <rect class="tile" x="24" y="416" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="435" r="5" fill="#aceebb"/>
+      <g transform="translate(52 425)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="439">linnea-site</text>
+      <text class="s" x="54" y="456">HTML · código privado · mexido há 11 dias</text>
+      <text class="nm" x="401" y="439" text-anchor="end">2</text>
+      <text class="s" x="401" y="456" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:835ms">
+      <rect class="tile" x="425" y="416" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="435" r="5" fill="#aceebb"/>
+      <g transform="translate(453 425)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="439">m2-scale-landing-page</text>
+      <text class="s" x="455" y="456">HTML · código privado · mexido há 11 dias</text>
+      <text class="nm" x="802" y="439" text-anchor="end">60</text>
+      <text class="s" x="802" y="456" text-anchor="end">commits · 7 PRs</text>
+    </g><g class="sobe" style="animation-delay:890ms">
+      <rect class="tile" x="24" y="476" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="495" r="5" fill="#aceebb"/>
+      <g transform="translate(52 485)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="499">paola-bevilacqua</text>
+      <text class="s" x="54" y="516">HTML · código privado · mexido há 11 dias</text>
+      <text class="nm" x="401" y="499" text-anchor="end">11</text>
+      <text class="s" x="401" y="516" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:945ms">
+      <rect class="tile" x="425" y="476" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="495" r="5" fill="#7ad48f"/>
+      <g transform="translate(453 485)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="499">unibet-front</text>
+      <text class="s" x="455" y="516">CSS · código privado · mexido há 11 dias</text>
+      <text class="nm" x="802" y="499" text-anchor="end">3</text>
+      <text class="s" x="802" y="516" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:1000ms">
+      <rect class="tile" x="24" y="536" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="555" r="5" fill="#4a4a4a"/>
+      <g transform="translate(52 545)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="559">yolov11</text>
+      <text class="s" x="54" y="576">sem linguagem · código privado · mexido há 11 dias</text>
+      <text class="nm" x="401" y="559" text-anchor="end">2</text>
+      <text class="s" x="401" y="576" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:1055ms">
+      <rect class="tile" x="425" y="536" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="555" r="5" fill="#2da44e"/>
+      <g transform="translate(453 545)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="559">true-frame-display</text>
+      <text class="s" x="455" y="576">TypeScript · código privado · mexido há 15 dias</text>
+      <text class="nm" x="802" y="559" text-anchor="end">494</text>
+      <text class="s" x="802" y="576" text-anchor="end">commits · 83 PRs</text>
+    </g><g class="sobe" style="animation-delay:1110ms">
+      <rect class="tile" x="24" y="596" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="615" r="5" fill="#116329"/>
+      <g transform="translate(52 605)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="619">limmo</text>
+      <text class="s" x="54" y="636">Python · código privado · mexido há 2 meses</text>
+      <text class="nm" x="401" y="619" text-anchor="end">10</text>
+      <text class="s" x="401" y="636" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:1165ms">
+      <rect class="tile" x="425" y="596" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="615" r="5" fill="#2da44e"/>
+      <g transform="translate(453 605)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="619">bevilacqua-mapa</text>
+      <text class="s" x="455" y="636">TypeScript · código privado · mexido há 3 meses</text>
+      <text class="nm" x="802" y="619" text-anchor="end">22</text>
+      <text class="s" x="802" y="636" text-anchor="end">commits · 1 PRs</text>
+    </g><g class="sobe" style="animation-delay:1220ms">
+      <rect class="tile" x="24" y="656" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="675" r="5" fill="#116329"/>
+      <g transform="translate(52 665)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="679">alfred</text>
+      <text class="s" x="54" y="696">Python · código privado · mexido há 4 meses</text>
+      <text class="nm" x="401" y="679" text-anchor="end">59</text>
+      <text class="s" x="401" y="696" text-anchor="end">commits · 39 PRs</text>
+    </g><g class="sobe" style="animation-delay:1275ms">
+      <rect class="tile" x="425" y="656" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="675" r="5" fill="#2da44e"/>
+      <g transform="translate(453 665)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="679">bevilacqua-arquitetura</text>
+      <text class="s" x="455" y="696">TypeScript · código privado · mexido há 5 meses</text>
+      <text class="nm" x="802" y="679" text-anchor="end">32</text>
+      <text class="s" x="802" y="696" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:1330ms">
+      <rect class="tile" x="24" y="716" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="735" r="5" fill="#2da44e"/>
+      <g transform="translate(52 725)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="739">prosp</text>
+      <text class="s" x="54" y="756">TypeScript · código privado · mexido há 6 meses</text>
+      <text class="nm" x="401" y="739" text-anchor="end">16</text>
+      <text class="s" x="401" y="756" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:1385ms">
+      <rect class="tile" x="425" y="716" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="735" r="5" fill="#aceebb"/>
+      <g transform="translate(453 725)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="739">interiores</text>
+      <text class="s" x="455" y="756">HTML · código privado · mexido há 6 meses</text>
+      <text class="nm" x="802" y="739" text-anchor="end">5</text>
+      <text class="s" x="802" y="756" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:1440ms">
+      <rect class="tile" x="24" y="776" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="795" r="5" fill="#2da44e"/>
+      <g transform="translate(52 785)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="799">bevilacqua</text>
+      <text class="s" x="54" y="816">TypeScript · código privado · mexido há 7 meses</text>
+      <text class="nm" x="401" y="799" text-anchor="end">6</text>
+      <text class="s" x="401" y="816" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:1495ms">
+      <rect class="tile" x="425" y="776" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="795" r="5" fill="#2da44e"/>
+      <g transform="translate(453 785)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="799">ark-flow-sync</text>
+      <text class="s" x="455" y="816">TypeScript · código privado · mexido há 8 meses</text>
+      <text class="nm" x="802" y="799" text-anchor="end">9</text>
+      <text class="s" x="802" y="816" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:1550ms">
+      <rect class="tile" x="24" y="836" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="855" r="5" fill="#116329"/>
+      <g transform="translate(52 845)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="859">bug-hunter-bot</text>
+      <text class="s" x="54" y="876">Python · código privado · mexido há 10 meses</text>
+      <text class="nm" x="401" y="859" text-anchor="end">1</text>
+      <text class="s" x="401" y="876" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:1605ms">
+      <rect class="tile" x="425" y="836" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="855" r="5" fill="#116329"/>
+      <g transform="translate(453 845)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="859">noir-consulta-dados</text>
+      <text class="s" x="455" y="876">Python · código privado · mexido há 10 meses</text>
+      <text class="nm" x="802" y="859" text-anchor="end">3</text>
+      <text class="s" x="802" y="876" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:1660ms">
+      <rect class="tile" x="24" y="896" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="915" r="5" fill="#2da44e"/>
+      <g transform="translate(52 905)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="919">arc-reactor-interface</text>
+      <text class="s" x="54" y="936">TypeScript · código privado · mexido há 10 meses</text>
+      <text class="nm" x="401" y="919" text-anchor="end">4</text>
+      <text class="s" x="401" y="936" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:1715ms">
+      <rect class="tile" x="425" y="896" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="915" r="5" fill="#7ad48f"/>
+      <g transform="translate(453 905)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="919">portfolio</text>
+      <text class="s" x="455" y="936">CSS · código privado · mexido há 11 meses</text>
+      <text class="nm" x="802" y="919" text-anchor="end">6</text>
+      <text class="s" x="802" y="936" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:1770ms">
+      <rect class="tile" x="24" y="956" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="975" r="5" fill="#2da44e"/>
+      <g transform="translate(52 965)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="979">ia</text>
+      <text class="s" x="54" y="996">TypeScript · código privado · mexido há 1 ano</text>
+      <text class="nm" x="401" y="979" text-anchor="end">1</text>
+      <text class="s" x="401" y="996" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:1825ms">
+      <rect class="tile" x="425" y="956" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="975" r="5" fill="#4a4a4a"/>
+      <g transform="translate(453 965)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="979">1-TaskFlow</text>
+      <text class="s" x="455" y="996">Kotlin · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="979" text-anchor="end">1</text>
+      <text class="s" x="802" y="996" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:1880ms">
+      <rect class="tile" x="24" y="1016" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="1035" r="5" fill="#4a4a4a"/>
+      <g transform="translate(52 1025)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="1039">2-ChatUI</text>
+      <text class="s" x="54" y="1056">Kotlin · código privado · mexido há 1 ano</text>
+      <text class="nm" x="401" y="1039" text-anchor="end">1</text>
+      <text class="s" x="401" y="1056" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:1935ms">
+      <rect class="tile" x="425" y="1016" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="1035" r="5" fill="#4a4a4a"/>
+      <g transform="translate(453 1025)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="1039">3-FoodieApp</text>
+      <text class="s" x="455" y="1056">Kotlin · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="1039" text-anchor="end">1</text>
+      <text class="s" x="802" y="1056" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:1990ms">
+      <rect class="tile" x="24" y="1076" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="1095" r="5" fill="#4a4a4a"/>
+      <g transform="translate(52 1085)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="1099">5-Podcastify</text>
+      <text class="s" x="54" y="1116">Kotlin · código privado · mexido há 1 ano</text>
+      <text class="nm" x="401" y="1099" text-anchor="end">1</text>
+      <text class="s" x="401" y="1116" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:2045ms">
+      <rect class="tile" x="425" y="1076" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="1095" r="5" fill="#4a4a4a"/>
+      <g transform="translate(453 1085)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="1099">6-FinTrack</text>
+      <text class="s" x="455" y="1116">Kotlin · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="1099" text-anchor="end">1</text>
+      <text class="s" x="802" y="1116" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:2100ms">
+      <rect class="tile" x="24" y="1136" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="1155" r="5" fill="#4a4a4a"/>
+      <g transform="translate(52 1145)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="1159">7-homeconnect</text>
+      <text class="s" x="54" y="1176">Kotlin · código privado · mexido há 1 ano</text>
+      <text class="nm" x="401" y="1159" text-anchor="end">1</text>
+      <text class="s" x="401" y="1176" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:2155ms">
+      <rect class="tile" x="425" y="1136" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="1155" r="5" fill="#4a4a4a"/>
+      <g transform="translate(453 1145)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="1159">8-LearnIt</text>
+      <text class="s" x="455" y="1176">Kotlin · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="1159" text-anchor="end">1</text>
+      <text class="s" x="802" y="1176" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:2210ms">
+      <rect class="tile" x="24" y="1196" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="1215" r="5" fill="#4a4a4a"/>
+      <g transform="translate(52 1205)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="1219">10-artgallerycatalogo</text>
+      <text class="s" x="54" y="1236">Kotlin · código privado · mexido há 1 ano</text>
+      <text class="nm" x="401" y="1219" text-anchor="end">1</text>
+      <text class="s" x="401" y="1236" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:2265ms">
+      <rect class="tile" x="425" y="1196" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="1215" r="5" fill="#4a4a4a"/>
+      <g transform="translate(453 1205)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="1219">9.-FitPlanner</text>
+      <text class="s" x="455" y="1236">Kotlin · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="1219" text-anchor="end">1</text>
+      <text class="s" x="802" y="1236" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:2320ms">
+      <rect class="tile" x="24" y="1256" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="1275" r="5" fill="#2da44e"/>
+      <g transform="translate(52 1265)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="1279">projectx</text>
+      <text class="s" x="54" y="1296">TypeScript · código privado · mexido há 1 ano</text>
+      <text class="nm" x="401" y="1279" text-anchor="end">2</text>
+      <text class="s" x="401" y="1296" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:2375ms">
+      <rect class="tile" x="425" y="1256" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="1275" r="5" fill="#2da44e"/>
+      <g transform="translate(453 1265)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="1279">apex-franchise-command</text>
+      <text class="s" x="455" y="1296">TypeScript · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="1279" text-anchor="end">3</text>
+      <text class="s" x="802" y="1296" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:2430ms">
+      <rect class="tile" x="24" y="1316" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="1335" r="5" fill="#2da44e"/>
+      <g transform="translate(52 1325)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="1339">meu-pequeno-devocional</text>
+      <text class="s" x="54" y="1356">TypeScript · código privado · mexido há 1 ano</text>
+      <text class="nm" x="401" y="1339" text-anchor="end">3</text>
+      <text class="s" x="401" y="1356" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:2485ms">
+      <rect class="tile" x="425" y="1316" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="1335" r="5" fill="#2da44e"/>
+      <g transform="translate(453 1325)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="1339">ex-volta-agora</text>
+      <text class="s" x="455" y="1356">TypeScript · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="1339" text-anchor="end">3</text>
+      <text class="s" x="802" y="1356" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:2540ms">
+      <rect class="tile" x="24" y="1376" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="1395" r="5" fill="#4ac26b"/>
+      
+      <text class="nm" x="54" y="1399">Hackathon</text>
+      <text class="s" x="54" y="1416">JavaScript · com Noahnaka · mexido há 1 ano</text>
+      <text class="nm" x="401" y="1399" text-anchor="end">1</text>
+      <text class="s" x="401" y="1416" text-anchor="end">commit seu</text>
+    </g><g class="sobe" style="animation-delay:2595ms">
+      <rect class="tile" x="425" y="1376" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="1395" r="5" fill="#2da44e"/>
+      <g transform="translate(453 1385)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="1399">electric-sentinel</text>
+      <text class="s" x="455" y="1416">TypeScript · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="1399" text-anchor="end">4</text>
+      <text class="s" x="802" y="1416" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:2650ms">
+      <rect class="tile" x="24" y="1436" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="1455" r="5" fill="#2da44e"/>
+      <g transform="translate(52 1445)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="1459">autoconvert-agencia</text>
+      <text class="s" x="54" y="1476">TypeScript · código privado · mexido há 1 ano</text>
+      <text class="nm" x="401" y="1459" text-anchor="end">27</text>
+      <text class="s" x="401" y="1476" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:2705ms">
+      <rect class="tile" x="425" y="1436" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="1455" r="5" fill="#2da44e"/>
+      <g transform="translate(453 1445)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="1459">echo-that-form</text>
+      <text class="s" x="455" y="1476">TypeScript · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="1459" text-anchor="end">2</text>
+      <text class="s" x="802" y="1476" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:2760ms">
+      <rect class="tile" x="24" y="1496" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="1515" r="5" fill="#2da44e"/>
+      <g transform="translate(52 1505)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="1519">autoconvert</text>
+      <text class="s" x="54" y="1536">TypeScript · código privado · mexido há 1 ano</text>
+      <text class="nm" x="401" y="1519" text-anchor="end">5</text>
+      <text class="s" x="401" y="1536" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:2815ms">
+      <rect class="tile" x="425" y="1496" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="1515" r="5" fill="#4a4a4a"/>
+      <g transform="translate(453 1505)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="1519">agencia-autoconvert</text>
+      <text class="s" x="455" y="1536">sem linguagem · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="1519" text-anchor="end">1</text>
+      <text class="s" x="802" y="1536" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:2870ms">
+      <rect class="tile" x="24" y="1556" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="1575" r="5" fill="#2da44e"/>
+      <g transform="translate(52 1565)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="1579">cage-fury-landing-page</text>
+      <text class="s" x="54" y="1596">TypeScript · código privado · mexido há 1 ano</text>
+      <text class="nm" x="401" y="1579" text-anchor="end">3</text>
+      <text class="s" x="401" y="1596" text-anchor="end">commits</text>
+    </g><g class="sobe" style="animation-delay:2925ms">
+      <rect class="tile" x="425" y="1556" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="1575" r="5" fill="#7ad48f"/>
+      <g transform="translate(453 1565)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="1579">felizaniversario</text>
+      <text class="s" x="455" y="1596">CSS · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="1579" text-anchor="end">1</text>
+      <text class="s" x="802" y="1596" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:2980ms">
+      <rect class="tile" x="24" y="1616" width="391" height="50" rx="10"/>
+      <circle cx="40" cy="1635" r="5" fill="#4a4a4a"/>
+      <g transform="translate(52 1625)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="68" y="1639">felizniv</text>
+      <text class="s" x="54" y="1656">sem linguagem · código privado · mexido há 1 ano</text>
+      <text class="nm" x="401" y="1639" text-anchor="end">1</text>
+      <text class="s" x="401" y="1656" text-anchor="end">commit</text>
+    </g><g class="sobe" style="animation-delay:3035ms">
+      <rect class="tile" x="425" y="1616" width="391" height="50" rx="10"/>
+      <circle cx="441" cy="1635" r="5" fill="#7ad48f"/>
+      <g transform="translate(453 1625)"><rect x="0" y="5" width="9" height="7" rx="1.5" fill="#8a8a8a"/><path class="ic" d="M2 5.5V3.6a2.5 2.5 0 0 1 5 0V5.5"/></g>
+      <text class="nm" x="469" y="1639">portfolio-matheus-cassiano</text>
+      <text class="s" x="455" y="1656">CSS · código privado · mexido há 1 ano</text>
+      <text class="nm" x="802" y="1639" text-anchor="end">29</text>
+      <text class="s" x="802" y="1656" text-anchor="end">commits</text>
+    </g>
+</svg>
